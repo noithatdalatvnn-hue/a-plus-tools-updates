@@ -6,11 +6,25 @@
   "payload": {
     "schema": 2,
     "provider": "github_signed_snapshot",
-    "generated_at": "2026-12-17T05:02:31Z",
-    "entry_count": 614,
-    "active_record_count": 508,
+    "generated_at": "2026-12-22T14:58:30Z",
+    "entry_count": 616,
+    "active_record_count": 510,
     "tombstone_count": 118,
     "entries": {
+      "697E3CB19490BB516565DB678F3F36F719CCCB1DDE8C8248613BD37D70252A1F": {
+        "product_id": "APLUS_OPTION",
+        "status": "issued",
+        "license_id_hash": "49704DA8FBC530800A2CFD43C2908556E6DE7F23FCDFCF0D30EF1784F930A3E8",
+        "updated_at": "2026-12-20T07:45:37.149Z",
+        "source": "manager_license"
+      },
+      "D71902E55A89992A580448579277E1D630541D29CB86FD4CE9CADB6AFC833BA0": {
+        "product_id": "APLUS_UNIFIED_SOLUTION",
+        "status": "issued",
+        "license_id_hash": "EFC1BB5FB434C8EC4E0B63BAF02B9889C687094CC0E283AFEA26AF2F475DB79A",
+        "updated_at": "2026-12-17T05:33:48.969Z",
+        "source": "manager_license"
+      },
       "7B46D5A471E715370D2DCC9F0182FD1E2BDA02C2147BF48A419A876FC8DE6A8C": {
         "product_id": "APLUS_UNIFIED_SOLUTION",
         "status": "released",
@@ -90,16 +104,16 @@
       },
       "21FD392C9FD6285FB04631A4479625BF520636447C150C35C4AB5D864E1B76E3": {
         "product_id": "APLUS_UNIFIED_SOLUTION",
-        "status": "replaced",
+        "status": "issued",
         "license_id_hash": "462F0B67885DE6A49C326B7609729D48F5F2843D88841FC46A2CA4864F8BC123",
-        "updated_at": "2026-12-17T05:00:17Z",
+        "updated_at": "2026-12-06T14:36:12.800Z",
         "source": "manager_license"
       },
       "89DA161166D2A36E5EF28C870E6C311CBA69AF5BC6B1CF6F4F83EAF1D6744933": {
         "product_id": "APLUS_UNIFIED_SOLUTION",
-        "status": "issued",
+        "status": "revoked",
         "license_id_hash": "61B7507807C1D88873A38705F5FDF0081510EAB6236BAF0089083588EFA46E49",
-        "updated_at": "2026-12-06T14:39:17.996Z",
+        "updated_at": "2026-12-17T05:01:07.162Z",
         "source": "manager_license"
       },
       "DE097D1ED4ED1E8403B6862EFC38701BE594A070220E3606217533CD27DC8421": {
@@ -279,9 +293,9 @@
       },
       "5391BD045D0830181BA9FC2DB7732DA926374962A295882452B0E6B05ACA7442": {
         "product_id": "APLUS_OPTION",
-        "status": "issued",
+        "status": "replaced",
         "license_id_hash": "2E519AAB7E4D5ADEE88058B01F111CA6F0056084EFDBA4759FB330E893966E40",
-        "updated_at": "2026-12-02T01:47:47.858Z",
+        "updated_at": "2026-12-20T07:45:37.149Z",
         "source": "manager_license"
       },
       "8EFA2E0E1AAF07E909E20F25144C3F7858AEA1CE46AD436C6C6018C46BBB5F53": {
@@ -2295,16 +2309,16 @@
       },
       "AFEF304EF537A27059EB84CCD7E9C44A49B0B26E0F670559D54E3F314FCE1D17": {
         "product_id": "APLUS_UNIFIED_SOLUTION",
-        "status": "replaced",
+        "status": "issued",
         "license_id_hash": "06B1137A818B4ABB51B455976BD676A2ECCB7FD6F02E265BCF5FFA560C6CB296",
-        "updated_at": "2026-12-17T05:00:17Z",
+        "updated_at": "2026-11-05T06:36:11.661Z",
         "source": "manager_license"
       },
       "C372BAD0C5A3865167E5E048A269ED711D1F957D63A315C5F1115157D522AF7D": {
         "product_id": "APLUS_UNIFIED_SOLUTION",
         "status": "replaced",
         "license_id_hash": "0E1B0F2985E62730C37EEDCB1012CEE6E13B30A681A964BE7F376D4D9A0F1EB4",
-        "updated_at": "2026-12-17T05:00:17Z",
+        "updated_at": "2026-12-22T14:58:23Z",
         "source": "manager_license"
       },
       "E41C283C6EC1B4782B7979E469DE88B19EDEAA8F43BEED4EBECBC1ACB9C99938": {
@@ -3291,7 +3305,7 @@
         "product_id": "APLUS_RSCALE",
         "status": "replaced",
         "license_id_hash": "11E6EC8F42E700B6A839A73EE453E9E45552434C4CBFC78FAE842EC42A5258FE",
-        "updated_at": "2026-12-17T05:02:21Z",
+        "updated_at": "2026-12-22T14:58:23Z",
         "source": "manager_license"
       },
       "5272ABE0FAE7A5F8426F2A4D98BEF3CEAF459B4F0DEF597F978C8495C37E04C4": {
@@ -3375,7 +3389,7 @@
         "product_id": "APLUS_OPTION",
         "status": "replaced",
         "license_id_hash": "8971016E9BA2B9EE8ABF359E7313A30511A894598DB6DF93CD553E9394F5209E",
-        "updated_at": "2026-12-17T05:02:29Z",
+        "updated_at": "2026-12-22T14:58:23Z",
         "source": "manager_license"
       },
       "9076C4C1061615D370FDEDA2BE45F4C4C088BE4D52CE27FF53ECAB442B806644": {
@@ -3501,7 +3515,7 @@
         "product_id": "APLUS_OPTION",
         "status": "replaced",
         "license_id_hash": "32807F3AB219DFEDC2E6CC129CD2DD577A3281F481857FD6995B3DE25C2A836D",
-        "updated_at": "2026-12-17T05:00:17Z",
+        "updated_at": "2026-12-22T14:58:23Z",
         "source": "manager_license"
       },
       "3C20165480E6A1608993E2E39E1617007FADA0215725947A64549C0EE0C7D009": {
@@ -4311,7 +4325,7 @@
       }
     }
   },
-  "payload_sha256": "a6b88086bcac38dde202221f57fee99aafa5cd35ef15c53c86694a0627445ea1",
-  "signature": "aJJJtM/PTO+fThNUWgCx5FWB2s++LVCtbH7BPNDRlu9LGnu7yKxQszvu0gU5H7JB3xP6SHBdTc6l+KD4+e6n/wfJpbU7W1qkyql8PA9rX3ejqNSt86SbK2E8kZS5SspyL8bz9bW0bt+/Kf5BueVCZysTH3EqTxuW+EJ09rzjPG4Ff215t1OLVu/cs7W2Xet8APZpKGm/lOAVR8RQx01xKR0op5aHNb9C7CXLbSdc28X4BHqYRlTJo+k6US8mP7G+7wUrx2QOTUAmp+gOxwGzrw94AcCa5aN86FO9bYnb0UBhXhzm/mWXNRuMhDNDYU8Dl8PbAidHeD5+Wq2EuJfa6vYnqYfk6aYPoNlnWHtTakz3Sr7CdRQhzMzzm+kXxb83dSZsKxkyavMSoRROFXg1GOJfelayPNgcSKtybvfMCjKONVQVnopxEAcCNjIRiiYug6VmuLlyIZKZlYcsNbaKzBK38srs/gE3mrmnDYynyX6kyqRHHNGAlL1MgL7B4gAb",
+  "payload_sha256": "115f6cc120ea24accb90bc4eef55980639ff471047979dc2f4fd8f067f91d01c",
+  "signature": "k3v+BjAVp1OQG5wpyf0jjmH6lVzrsNSRwH7bEUCti837yVBUu3xQQPa5kHFpsa74XGL/BzHHQqmCU8I4wobzWK4x6k0Tgxy0JbpVQFVX/cIPzwvCK2Sh5VHzw07B0P9pgmw7wmt5+WfctMNXXSe/pJNjiaB51fjDEjjTQGxT4iE2EEqL0eLKb2TWXIwESG0paQWl1vdxP7aigJUr/M8OAxNKZL4v3NmVysZLPjuXTJXxkgSUEwuHJb2ROK4WteY1cLPwUNavPUb8nahgQ/CpF/jbpw5G4WJlKx8X44IL3oFuacyTG+8QWkdZ9zAf9Zs9s6udDy1ZTZpO2pStFdmybJBxZWFqaKk+zbP1bshqxo9SBXFXseokh+SXaZFFIKwhfeNfZV7TxKwYJPnU4O5UcXFNS4IOusIR/2/OPgRRc63VflKm+SqnK9gN9Hua6sb46Y1fkfsrtiljaOmQwTo5f/Jg9sctJZ7/NQe+pthRf6B9NpaOCNITa2asSrmT4hgR",
   "public_key_fingerprint": "ABCC-9154-A6F5-DD74-EF77-7BCD-B10B-A128-966D-60C2-BAED-D8F3-9AFD-F816-9288-2400"
 }
