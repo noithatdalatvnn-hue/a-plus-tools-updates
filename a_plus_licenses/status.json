@@ -6,23 +6,1941 @@
   "payload": {
     "schema": 2,
     "provider": "github_signed_snapshot",
-    "generated_at": "2026-12-26T03:54:43Z",
-    "entry_count": 619,
-    "active_record_count": 513,
+    "generated_at": "2027-01-02T13:25:36Z",
+    "entry_count": 893,
+    "active_record_count": 787,
     "tombstone_count": 118,
     "entries": {
-      "0C52B8A720F71B5FA74A1464DADF8586442823F4325A27391A1C702059AE879B": {
+      "37E36C591474D927A9F8727FD467D7C8806C3FC9651A5D7612E62452B286D3CC": {
+        "product_id": "APLUS_UNIFIED_CUBE_VIEW",
+        "status": "issued",
+        "license_id_hash": "9870A1CEE70312EA39027D1F4021C983BAC154EA62F98FB1E6E118437E317C25",
+        "updated_at": "2027-01-02T13:11:32.955Z",
+        "source": "manager_license"
+      },
+      "55AB92B196F776A90B63D8349F22F8786B2F255942DC4B3DDC5ED5C0CAE7CCB3": {
+        "product_id": "APLUS_UNIFIED_TROWEL",
+        "status": "issued",
+        "license_id_hash": "3CAAC0EC382FB0204D046A6473F0F80A0CA0DFE5A6ECE4EE7FF2BD95AD5952F6",
+        "updated_at": "2027-01-02T13:11:32.955Z",
+        "source": "manager_license"
+      },
+      "F306D163262FE25DC4848FA74419386E3FA018718FE2941E6D37A4DE57CA9EBC": {
+        "product_id": "APLUS_UNIFIED_STRETCH_STANDALONE",
+        "status": "issued",
+        "license_id_hash": "CEEBE38A49D676D09871673779E477BD9602C96FBE7A980FB904CE2E35BC81A4",
+        "updated_at": "2027-01-02T13:11:32.955Z",
+        "source": "manager_license"
+      },
+      "D82305A68330E486467D8D8A2413C39E944CDCCC0DFADE0E7049C09D1D3C218B": {
+        "product_id": "APLUS_UNIFIED_LIEN_KET_NGANG",
+        "status": "issued",
+        "license_id_hash": "A452224AE46FD29682AE8A7918D6C2800805CD45F6173A2DCE8C3551AC7896AA",
+        "updated_at": "2027-01-02T13:11:32.955Z",
+        "source": "manager_license"
+      },
+      "DC5DBEFF2107E7FEE435D7E0A6D6E70A457D674B9038FBA61FBB4F03DE934882": {
+        "product_id": "APLUS_UNIFIED_LIBRARY",
+        "status": "issued",
+        "license_id_hash": "047B3720987FA9C3285BF369F19EC05FE3FD782EA4B654ED32295B21E9309563",
+        "updated_at": "2027-01-02T13:11:32.955Z",
+        "source": "manager_license"
+      },
+      "6DB0E3D3FA2FAC2BD57A0AA563A0930EB33087CE5A067A9EF2449F67CB4D96DE": {
+        "product_id": "APLUS_UNIFIED_DO_DAY_STANDALONE",
+        "status": "issued",
+        "license_id_hash": "A0B745AE879EA48022EE48AAFA5642D5E2F03075512F3D86FB7F4E80F2EAA853",
+        "updated_at": "2027-01-02T13:11:32.955Z",
+        "source": "manager_license"
+      },
+      "E6BD2716359D5B012DA537F369DB11ECF981F8A090F3B94620481BEA80617704": {
+        "product_id": "APLUS_UNIFIED_DC_PRESET",
+        "status": "issued",
+        "license_id_hash": "3277005EB94643493575F30DFBA87D990655821482B73327BF78C9F545114605",
+        "updated_at": "2027-01-02T13:11:32.955Z",
+        "source": "manager_license"
+      },
+      "4E1991503EF70276360547F57228AA030ACE263C6B8A2F1B67A34019E8DAA9BB": {
+        "product_id": "APLUS_UNIFIED_COMBINE",
+        "status": "issued",
+        "license_id_hash": "468BBF6FD461EEBAA3CC9DA284461DE43C13ACB31EBA64E2AC1A72C8BE9AF78B",
+        "updated_at": "2027-01-02T13:11:32.955Z",
+        "source": "manager_license"
+      },
+      "61EBFE7D01B39FF8E80D8899F20DDC136A59DFB66B6BC4D516E64BBFA23E31A0": {
+        "product_id": "APLUS_MCOLOR",
+        "status": "issued",
+        "license_id_hash": "DEEAC70BCD105A84CFF18A48EF7856525D01B80AEABB099302DB11E0A7AC27F3",
+        "updated_at": "2027-01-02T13:11:32.955Z",
+        "source": "manager_license"
+      },
+      "9EC08DAA6D8763B24919FD36627C096081EC334E93994E6358BF23CAE5DB6C33": {
+        "product_id": "APLUS_UNIFIED_DUC_KHUNG_STANDALONE",
+        "status": "issued",
+        "license_id_hash": "E6239965061B51F073778AFD386D91FA046A273040E5C4DCB8961C8909164103",
+        "updated_at": "2027-01-02T13:11:32.955Z",
+        "source": "manager_license"
+      },
+      "77FDE2646C0BC70984E3D0D92FBF2AD4ECE8B7E79CC6ACD6BBE7467F13DBB0C3": {
+        "product_id": "APLUS_UNIFIED_KHAU_AM_DUONG_STANDALONE",
+        "status": "issued",
+        "license_id_hash": "606EA1E2556BFEB0B41EE3F1CD8E2F35596F8955D9C09907824859BB31BF6F6A",
+        "updated_at": "2027-01-02T13:11:32.955Z",
+        "source": "manager_license"
+      },
+      "05CC978A4153CD63340ACBAAC61DE91C5E11D136A86C11E72B21016843619D7B": {
+        "product_id": "APLUS_UNIFIED_KHAU_VAN_STANDALONE",
+        "status": "issued",
+        "license_id_hash": "119A1839EA50673334EFDC525C3395C4021E9179003706562552CAE83CBC2782",
+        "updated_at": "2027-01-02T13:11:32.955Z",
+        "source": "manager_license"
+      },
+      "5B6EEABD5391D8BB026DD72F7FA7487BF3CEE8E28BE22CAD724260E23D79B88E": {
+        "product_id": "APLUS_UNIFIED_KHU_DAO_STANDALONE",
+        "status": "issued",
+        "license_id_hash": "08269F5C4085160F9DBA509D75B95B1F7F99959C14FC39957DAC545DF5503122",
+        "updated_at": "2027-01-02T13:11:32.955Z",
+        "source": "manager_license"
+      },
+      "FF665C1BEA4B6B538C79837D44D36CBCA87DAE44E8A45A941EB5DF63CF54F60C": {
+        "product_id": "APLUS_UNIFIED_NGAN_KEO_STANDALONE",
+        "status": "issued",
+        "license_id_hash": "4D407F3149DE72CD4DC6D41A4B8CDA9AC7930A84564B123AE99BB05D8390581A",
+        "updated_at": "2027-01-02T13:11:32.955Z",
+        "source": "manager_license"
+      },
+      "226A9A3CEFABC5BBBD87D6C9A82B8C3BCC9FBCFD6F547C02DF2332BDF94E9A58": {
+        "product_id": "APLUS_UNIFIED_NOI_VAN_STANDALONE",
+        "status": "issued",
+        "license_id_hash": "554C29C01AA76C9B9D2D39F20FAF174A60341825A2792A6E7AC8C295D7E7AA5E",
+        "updated_at": "2027-01-02T13:11:32.955Z",
+        "source": "manager_license"
+      },
+      "9BC90266D4E8EAB5A2BBB87E36282FB15CDDDDB6B8ACF61BE090F8382211361F": {
+        "product_id": "APLUS_UNIFIED_PHUC_HOI_TAM_STANDALONE",
+        "status": "issued",
+        "license_id_hash": "B6837C9C44D8343780FB3C7FE82B69564D74EA5BCF640EB64D4CFF77D3C9AC92",
+        "updated_at": "2027-01-02T13:11:32.955Z",
+        "source": "manager_license"
+      },
+      "18A813486A68BC954215295FB27A7C40EA6414774E6BCD1EC33885B4CD93AC26": {
+        "product_id": "APLUS_UNIFIED_TAO_CANH",
+        "status": "issued",
+        "license_id_hash": "FDE3213819A9C61A618D19E069E0B1A0CBB07198741896AF6B7CEFB6503B5482",
+        "updated_at": "2027-01-02T13:11:32.955Z",
+        "source": "manager_license"
+      },
+      "D6FACABCF8B422F27FDF076FC13C7D3E488DFD61CCB9C03B8BB1265AD7182A50": {
+        "product_id": "APLUS_UNIFIED_UON_CONG_STANDALONE",
+        "status": "issued",
+        "license_id_hash": "0B0D1E4ED3320A26D9305B75650AB94861819455EC619D8D0BFE42FDF1BBB014",
+        "updated_at": "2027-01-02T13:11:32.955Z",
+        "source": "manager_license"
+      },
+      "30FACAFFF7587920809B993E097F6145C3EF35F0FC4F4498395C4F3F8986672B": {
+        "product_id": "APLUS_UNIFIED_BO_GOC_STANDALONE",
+        "status": "issued",
+        "license_id_hash": "C55119CF97D99904521481001F4BB5DB62C36106EBFFCF82675E33CBCD6B846A",
+        "updated_at": "2027-01-02T13:11:32.955Z",
+        "source": "manager_license"
+      },
+      "C81EF3CD9D0418D62F5F8BE5D55AD4324CA8B29AAF83496288BEE24DD7A1CA97": {
+        "product_id": "APLUS_UNIFIED_BAO_RANH_STANDALONE",
+        "status": "issued",
+        "license_id_hash": "E92B82490390AC613DA1864586E14FAB5AB9767A023A365199FB2B10F9C1664F",
+        "updated_at": "2027-01-02T13:11:32.955Z",
+        "source": "manager_license"
+      },
+      "961A60BCCF4EEBD6DD746D18949B769783478BFD47E98AB6132BA89E9048CCEE": {
+        "product_id": "APLUS_UNIFIED_TIET_DIEN",
+        "status": "issued",
+        "license_id_hash": "27FB171589B069953B6E01CAB8C3B8DF05EABA366F7084DFCE48F17FA8D74201",
+        "updated_at": "2027-01-02T13:11:32.955Z",
+        "source": "manager_license"
+      },
+      "6B5FB49C15CD7BB130834642CB538064127A3A4642748B49C5036C5570D02B18": {
+        "product_id": "APLUS_UNIFIED_BAN_LE",
+        "status": "issued",
+        "license_id_hash": "D8812739E1D3D9F7156AB2D239FDFEA69E9C8D3230A99089AEE0BEFF3873E216",
+        "updated_at": "2027-01-02T13:11:32.955Z",
+        "source": "manager_license"
+      },
+      "7C66D64AFDF2FCC862DF0C8A35687E11FD9FC42CC3626840F09DDCACE039CD00": {
+        "product_id": "APLUS_UNIFIED_TAO_TAM",
+        "status": "issued",
+        "license_id_hash": "3DA5FE595113179C74F746937B509AF8E0F078CD9006D6D70EE04D1E55A04D04",
+        "updated_at": "2027-01-02T13:11:32.955Z",
+        "source": "manager_license"
+      },
+      "30CB3BBF020EC9ADFE78B761A733A0B8D1D1CFCCB7B85F4D5A2B86265C927FBF": {
+        "product_id": "APLUS_UNIFIED_SOLUTION",
+        "status": "issued",
+        "license_id_hash": "021B2C1118AA4F0AE5CF01D1B33CA4C3814CF3211C68899EEFE94B6B1E170A92",
+        "updated_at": "2027-01-02T13:11:32.955Z",
+        "source": "manager_license"
+      },
+      "482454A5B5A59D0E1F51E4940DF26B74FEC8298C740E4FE83A1997EB8D86EA5C": {
+        "product_id": "APLUS_RSCALE",
+        "status": "issued",
+        "license_id_hash": "CEE7B3A1CA38B9BAAAEBC7029BE7045673AE6850726E5A0F65F8DDE87AB88668",
+        "updated_at": "2027-01-02T13:11:32.955Z",
+        "source": "manager_license"
+      },
+      "377399CA12C4221C463DDBD2334CFAA9E6EC8F966114DF0B0E6809FE40299EF7": {
         "product_id": "APLUS_OPTION",
         "status": "issued",
+        "license_id_hash": "AEE4E3243B19D3F679C0CADC18F22A3C4940AB94B4773035C4C0FB5E9E87654D",
+        "updated_at": "2027-01-02T13:11:32.955Z",
+        "source": "manager_license"
+      },
+      "190EB503D9B33F5BD18A87A8C738C5DFD44B14F9551C9A86ED45040B58B80715": {
+        "product_id": "APLUS_A_FIND",
+        "status": "issued",
+        "license_id_hash": "EFF4A74B9FC421E2BC104B35D2518B20DC430149618A88C7BF61138A4B6E0E7F",
+        "updated_at": "2027-01-02T13:11:32.955Z",
+        "source": "manager_license"
+      },
+      "1E295031B5B8423C6BA41444B12DA70610B15E05916486F3722040FE8F7A21D1": {
+        "product_id": "APLUS_UNIFIED_CUBE_VIEW",
+        "status": "replaced",
+        "license_id_hash": "CE232A84AF41AF10BD94191310AB4313A213B85246D11BBDBB9B1B66B9820189",
+        "updated_at": "2027-01-02T13:11:32.955Z",
+        "source": "manager_license"
+      },
+      "DFEEC25AC5927A0472A07C22E26ADA65736BF7D8D4487CD050600449D64A80D5": {
+        "product_id": "APLUS_UNIFIED_TROWEL",
+        "status": "issued",
+        "license_id_hash": "6C3DC2B66F6898EFE103B73A7987DE07E6982E61A9CAE08FFD8CFCB21DB97764",
+        "updated_at": "2027-01-02T10:45:09.534Z",
+        "source": "manager_license"
+      },
+      "47CD0A7C0EE866D2E2F1D5864509E873E4323CCE09C70AE517A8B12A8F7B0C68": {
+        "product_id": "APLUS_UNIFIED_STRETCH_STANDALONE",
+        "status": "issued",
+        "license_id_hash": "0FE03162ACA3E2F6767A1EDE73155FC4C74D15DC0BC063873E634C6E8F05742A",
+        "updated_at": "2027-01-02T10:45:09.534Z",
+        "source": "manager_license"
+      },
+      "9E86475B21FC0FE7EC5D89AE4E1CFEEBC9015BF80AEB3994D3C0434E1CDDB4BF": {
+        "product_id": "APLUS_UNIFIED_LIEN_KET_NGANG",
+        "status": "issued",
+        "license_id_hash": "0BE79016B6C1C7E5B337B0A3AF664EAFB92558D78CB033D2977A2883E162CF55",
+        "updated_at": "2027-01-02T10:45:09.534Z",
+        "source": "manager_license"
+      },
+      "EA123846A55DCBA5F4860390D93A5B992F1940497A92EA93641E6DF5B386691D": {
+        "product_id": "APLUS_UNIFIED_LIBRARY",
+        "status": "issued",
+        "license_id_hash": "5C89163682DD41138468E4EF099D53AD6479913E62558CE67C3B74A2DD78919A",
+        "updated_at": "2027-01-02T10:45:09.534Z",
+        "source": "manager_license"
+      },
+      "477C3D3F5B3F89E564652CAE5C6DF8E849C4986125E7A926EF87C5A5E3703B95": {
+        "product_id": "APLUS_UNIFIED_DO_DAY_STANDALONE",
+        "status": "issued",
+        "license_id_hash": "67F3223926E1C3AE19DB7AE956D2980B8BE374F5E05381C67A2E4FCB3DE52AA2",
+        "updated_at": "2027-01-02T10:45:09.534Z",
+        "source": "manager_license"
+      },
+      "57069E3B394C89E9AAD7BEB9049F830E4B554AEAB9CEABD312BB45DF034D97D1": {
+        "product_id": "APLUS_UNIFIED_DC_PRESET",
+        "status": "issued",
+        "license_id_hash": "AF9C7C375853C68DC1438BF834D559319D103FCD62492CEA502A17007F60EC71",
+        "updated_at": "2027-01-02T10:45:09.534Z",
+        "source": "manager_license"
+      },
+      "7BF0CAEDEF45E0E213D5087FAF89C7FBECDA3E07A288BAEE15CAC28CFCD9ABA5": {
+        "product_id": "APLUS_UNIFIED_COMBINE",
+        "status": "issued",
+        "license_id_hash": "75865CC7ADAFFF1453EAA13D0F9609812E6E45A7C99EC9CE190872F2944615E7",
+        "updated_at": "2027-01-02T10:45:09.534Z",
+        "source": "manager_license"
+      },
+      "6261C2585F7C94E574CD3BD8320CA6B5D4D7EB203716443AB80B5F47AB986024": {
+        "product_id": "APLUS_MCOLOR",
+        "status": "issued",
+        "license_id_hash": "6260BA56FC128F0C36714C5D01C0E3A588790EA3D24FDE6DC35453F2C630FA1E",
+        "updated_at": "2027-01-02T10:45:09.534Z",
+        "source": "manager_license"
+      },
+      "6FF18481581E61C2AE69C49C8FA5311239994345C58A98D0683624411913F61C": {
+        "product_id": "APLUS_UNIFIED_DUC_KHUNG_STANDALONE",
+        "status": "issued",
+        "license_id_hash": "590D3B9321DCCAFD4BD54A591FF43C0D74719DF45DC3309D3B4D8C80737784B4",
+        "updated_at": "2027-01-02T10:45:09.534Z",
+        "source": "manager_license"
+      },
+      "580B4E8DAEA024DAFB6A161D201FAAA1EDA91C15ED7948380EA31CE704EB3A24": {
+        "product_id": "APLUS_UNIFIED_KHAU_AM_DUONG_STANDALONE",
+        "status": "issued",
+        "license_id_hash": "A194C786C87E1D3BF04A4F0C12FB1E11DE81C963759FBC50A356BB24332E3026",
+        "updated_at": "2027-01-02T10:45:09.534Z",
+        "source": "manager_license"
+      },
+      "B3FF8A0961F4516CA8A853FCECDCDA3137914502F88648DC00C8980D8F65D47E": {
+        "product_id": "APLUS_UNIFIED_KHAU_VAN_STANDALONE",
+        "status": "issued",
+        "license_id_hash": "8359C900BC19BF194E72A4D469FA025FB976364A45A740D8B4DE74C8C1AECC52",
+        "updated_at": "2027-01-02T10:45:09.534Z",
+        "source": "manager_license"
+      },
+      "3DC45B4E4105BD57838A72D598FFF4FC211F36FEABAD038DCE0C4512710D3275": {
+        "product_id": "APLUS_UNIFIED_KHU_DAO_STANDALONE",
+        "status": "issued",
+        "license_id_hash": "1DDE947F84F87E0D079D5D85104C86C296CF83892281B5D5CF73325A97D68903",
+        "updated_at": "2027-01-02T10:45:09.534Z",
+        "source": "manager_license"
+      },
+      "3E6B012D811FD55D39F7B0D693B52A879CF0936A0A1FBF9BFE3125E574953753": {
+        "product_id": "APLUS_UNIFIED_NGAN_KEO_STANDALONE",
+        "status": "issued",
+        "license_id_hash": "1C4A07C6740B531CE1A2D44C42809302C104494F35DCDBDA1128EE8AF1DF7265",
+        "updated_at": "2027-01-02T10:45:09.534Z",
+        "source": "manager_license"
+      },
+      "97D60542FB73F0B6E7DB5278F15E2416927E8E24A9BD003E3B12CA6623A6A7EF": {
+        "product_id": "APLUS_UNIFIED_NOI_VAN_STANDALONE",
+        "status": "issued",
+        "license_id_hash": "F80B745B6F235788C01010DAC92B27FEF5B14539000B8D75403F88832714411E",
+        "updated_at": "2027-01-02T10:45:09.534Z",
+        "source": "manager_license"
+      },
+      "6303558DDFA88DE449ECA2A564B9BA87C6C23F8C88D746536D30196DF91EE1E2": {
+        "product_id": "APLUS_UNIFIED_PHUC_HOI_TAM_STANDALONE",
+        "status": "issued",
+        "license_id_hash": "BAA3E6C5DBDA31F701E07515FD18478D7B8CBC526922ECFA8FF4E59CE6025BB9",
+        "updated_at": "2027-01-02T10:45:09.534Z",
+        "source": "manager_license"
+      },
+      "0B21D2DC8E546C196777CFA0A4EB04A94F44738D2B8B387BA523858CEC31700B": {
+        "product_id": "APLUS_UNIFIED_TAO_CANH",
+        "status": "issued",
+        "license_id_hash": "9C1D2C5CD04F18E5AF4EBA09BFDAC1B4743F43CF806471549BB4F81A6E56A2BE",
+        "updated_at": "2027-01-02T10:45:09.534Z",
+        "source": "manager_license"
+      },
+      "CE01661E1C5EFEFB42B41503D38E504B429AB349974D67B2864467DA0315CD30": {
+        "product_id": "APLUS_UNIFIED_UON_CONG_STANDALONE",
+        "status": "issued",
+        "license_id_hash": "17CE7452F4EA7560225BEA79541A9A9609B567E3741290287A15B52ABBD048CF",
+        "updated_at": "2027-01-02T10:45:09.534Z",
+        "source": "manager_license"
+      },
+      "52E4415114F2DBE72BF8D4119054804B11801E0D35A0B49AE1BB93F264015D4E": {
+        "product_id": "APLUS_UNIFIED_BO_GOC_STANDALONE",
+        "status": "issued",
+        "license_id_hash": "37411B45873D66B2FC600BE60038DAE41983A53DABB39774040871574C51399A",
+        "updated_at": "2027-01-02T10:45:09.534Z",
+        "source": "manager_license"
+      },
+      "5ABDCF562EED86073BD08D85524DB0C57C7A541074D9949C7A5BCAE5C97B51A1": {
+        "product_id": "APLUS_UNIFIED_BAO_RANH_STANDALONE",
+        "status": "issued",
+        "license_id_hash": "916BF250488E188C4D4A540B1F72F53511B014959303C31AADA60639FA2FB4F7",
+        "updated_at": "2027-01-02T10:45:09.534Z",
+        "source": "manager_license"
+      },
+      "AE94BAAE7A06B751F615599EE880F6F7B6CB2D27A2BA900021869441B471FD05": {
+        "product_id": "APLUS_UNIFIED_TIET_DIEN",
+        "status": "issued",
+        "license_id_hash": "CAB03BB8199878A039FB38A46C4CB2D9BEC066CAF2BFB5A7BC318570C2A7B7BF",
+        "updated_at": "2027-01-02T10:45:09.534Z",
+        "source": "manager_license"
+      },
+      "1EB40D07AA7E9401F82462B2269A2FF827D7D2E2E2F13D1895C3015E00833DD3": {
+        "product_id": "APLUS_UNIFIED_BAN_LE",
+        "status": "issued",
+        "license_id_hash": "24D7891BF2A34252F3D630C2CE7C5A1C6337A69A2D7C0CAAA22C8AC06DCB0F72",
+        "updated_at": "2027-01-02T10:45:09.534Z",
+        "source": "manager_license"
+      },
+      "35C8D0AC969DA4C3DB7D4580A99A8C4C3DA80E32CFCE9D6ED92D01C05FE408FD": {
+        "product_id": "APLUS_UNIFIED_TAO_TAM",
+        "status": "issued",
+        "license_id_hash": "314EDCE428EE1C2B4AD03291832167085017A2695AD0B77CC936F89AB84C828D",
+        "updated_at": "2027-01-02T10:45:09.534Z",
+        "source": "manager_license"
+      },
+      "58C1328A7237503310E407B015430F6C42E4387AA9FDA5F25D9BF3E3C6C0B9ED": {
+        "product_id": "APLUS_UNIFIED_SOLUTION",
+        "status": "issued",
+        "license_id_hash": "F616CE6499B1F27961A0E3A0E6D8BECC91F24660F68407963C4185366BF6FE3C",
+        "updated_at": "2027-01-02T10:45:09.534Z",
+        "source": "manager_license"
+      },
+      "0A9A8B3026E70003F4E0176B2F098F8C37CF62FBE5BD715A41A3D46BD0C584F3": {
+        "product_id": "APLUS_RSCALE",
+        "status": "issued",
+        "license_id_hash": "5C4F04BA3A0A099E19CAB95FF9068E97CADE139212814780C7E276EBD3DB1D57",
+        "updated_at": "2027-01-02T10:45:09.534Z",
+        "source": "manager_license"
+      },
+      "23959EE15BF81C89E67B7CD4F9EDE732CF88EAF653DF31CB820A14553FAD165C": {
+        "product_id": "APLUS_OPTION",
+        "status": "replaced",
+        "license_id_hash": "5DD1EE320F9E7A23B57F4A7A7EB86CBB203078143435C8D573B53649F9B45651",
+        "updated_at": "2027-01-02T13:11:32.955Z",
+        "source": "manager_license"
+      },
+      "1E7751E6C151829D4436158AEAABD5A4DC2DF8375B8DEF04B711972AC1638A1B": {
+        "product_id": "APLUS_A_FIND",
+        "status": "issued",
+        "license_id_hash": "F2B57B39CB377CB55C225E1629DC29579BCFD022803D95DE10CF7261DBC0AF7B",
+        "updated_at": "2027-01-02T10:45:09.534Z",
+        "source": "manager_license"
+      },
+      "B8E7C0DB6ED1DBFFE192B789205ECAF1835CF00F66845B1055031A5C5901EC7F": {
+        "product_id": "APLUS_UNIFIED_CUBE_VIEW",
+        "status": "released",
+        "license_id_hash": "7BA83295C9F8BF75AE70D6BA80097BE15167495D81A60C31BDE0B4607446C6CA",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "532FE6D8CCE2F86D864F5930C26135CF2E3BCB46ED45535D8DB0606FF20E59FF": {
+        "product_id": "APLUS_UNIFIED_TROWEL",
+        "status": "released",
+        "license_id_hash": "2C0F86C0655EBD14881FC39DAD2E4529332229FFCBB3EA6E09A5DC8E5E5B1FFA",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "244D4569D6E597EC63B2452C79478CB2694058D7831F4B3A325EE4E23E6C25C9": {
+        "product_id": "APLUS_UNIFIED_STRETCH_STANDALONE",
+        "status": "released",
+        "license_id_hash": "72F8D4B89668C7D88087BDFCA2C8A8220F9EBA903694A6D504CE620E91F62F27",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "B5E7B582CF8B2F60A370DDE076FDD71141CF84DFA080D58FF9B1DEA6CE125999": {
+        "product_id": "APLUS_UNIFIED_LIEN_KET_NGANG",
+        "status": "released",
+        "license_id_hash": "AF5DBF4AC6D880F1F64F4F0AE57DF128BA933B131AD6AE01ABE670DBA9186009",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "D9F4F890A2506D696F0261C77D45651A875402E8D1CBA5ED67A61A591F494EB2": {
+        "product_id": "APLUS_UNIFIED_LIBRARY",
+        "status": "released",
+        "license_id_hash": "71388EEDC87B1F742D7DC18F17D8A5F24AB15E65A710C92D05BBF70DBCC1D7CD",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "7DC1320A3D00AA2FBA6BDBB46DDA337AD3DA608CD03F7CD24EAC4A69AD32101C": {
+        "product_id": "APLUS_UNIFIED_DO_DAY_STANDALONE",
+        "status": "released",
+        "license_id_hash": "CBCD2B9C29B563F1504DC8DC7867CFFE7EE2D054CCD62A5F45F5554330F431B3",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "1CBC0492A0C7B65649E99D48F2557D2C8C16AA3DEE880666938067F870B29A2D": {
+        "product_id": "APLUS_UNIFIED_DC_PRESET",
+        "status": "released",
+        "license_id_hash": "02FAAFEF5C3AB2DA64F5D91FD4D4608AC65BD423C273479F14AE5AB9BCDD2235",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "789FFAF14F7EC8B768BC2B00EBD3714DF1FA737B55D47EAF5E1019239E3A9706": {
+        "product_id": "APLUS_UNIFIED_COMBINE",
+        "status": "released",
+        "license_id_hash": "0AFEA35D66305439761AA28EAB5B7F571EDF651DB2CC258FDAB6A67F8F86302F",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "D7D4B3BA93E6D40808121D406A099BBAB86300879BB9FA96FC2884C557BCF690": {
+        "product_id": "APLUS_MCOLOR",
+        "status": "released",
+        "license_id_hash": "3E5D76CF4DC6314F28B5E3CD98844BC1FAAA4B2EBCF9DB2C04ABB41FCCB40FA8",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "43AB71C60E14EE5034D6887C2BEEC8E6A5A81763DBDC91CB54F8FBA63BDB840F": {
+        "product_id": "APLUS_UNIFIED_DUC_KHUNG_STANDALONE",
+        "status": "released",
+        "license_id_hash": "18371C61C631527F829E21E0E4E62958A17FC84323A8298AD6EBE888B154C226",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "5E87FCAD6887DCAB79502E3B680CB642F118454852C2CA8E676F4C76174A77F3": {
+        "product_id": "APLUS_UNIFIED_KHAU_AM_DUONG_STANDALONE",
+        "status": "released",
+        "license_id_hash": "074762033C13B64CF59D5C0411D9CAE5C5A68B051A55E73A984DB35B7351ABA1",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "39E7E56105AAC78EAB27EDC8419A18AB6C95C85D91E9B9813113C9C68F2C7384": {
+        "product_id": "APLUS_UNIFIED_KHAU_VAN_STANDALONE",
+        "status": "released",
+        "license_id_hash": "9BF33C7E91B943BC9CD15B695FE7036121D19FFDEE4F3621C4EBBC4F4A21AD21",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "11CA4ABD11890A41ACD67F6CF137DD0848796C9BF381DD7052A2523A354F3EEF": {
+        "product_id": "APLUS_UNIFIED_KHU_DAO_STANDALONE",
+        "status": "released",
+        "license_id_hash": "01B1EC52AD99F9001E65125AAD509572C84D106D8118B04163718EE301602F2B",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "C8EAD666DFBF0FF323EEA503C20B81EA00BD598AFD10287BF983AFBC70ADC07B": {
+        "product_id": "APLUS_UNIFIED_NGAN_KEO_STANDALONE",
+        "status": "released",
+        "license_id_hash": "E7494EC811C4F9DCF1500A2A0C7AC3EB7B15479DC0FEEDB9114D1ABE5A97305E",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "5F3FDE9D4320344AFAE178034A680234BA58359332635115740AA871304B33AF": {
+        "product_id": "APLUS_UNIFIED_NOI_VAN_STANDALONE",
+        "status": "released",
+        "license_id_hash": "4ED6C3524D292A951C36C32227770DAA428E825DD44CCDABDBD22C376AEE5B25",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "299215D865410541FC3C43A638A2DA5A0EBAECEFA1B6012CE6FBCBFB04E36D99": {
+        "product_id": "APLUS_UNIFIED_PHUC_HOI_TAM_STANDALONE",
+        "status": "released",
+        "license_id_hash": "23040DCB80326BA7348CF7AA44A72ADD1DE30554E1032C34F37EF22C8CA74A09",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "714F3F6C90235D289F2F803DB4C6B2B149006D158A17FE09C4879D63A589B41E": {
+        "product_id": "APLUS_UNIFIED_TAO_CANH",
+        "status": "released",
+        "license_id_hash": "74502C4F7E25FC6A3FB6332BA040A52A5AF04989D61C1B9672D3BF53DE38E14F",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "3B3CB7E31C351CA5A2C603A3A2108BA1E5A4895D8E5AF83E01E5835D4193F64E": {
+        "product_id": "APLUS_UNIFIED_UON_CONG_STANDALONE",
+        "status": "released",
+        "license_id_hash": "2403BE7EF9C6DE1B82834D7BF54966A4625A6972360071F482D6D7949CFD53C3",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "7F87F523289B229C18C259AB15D898F86545F153442224F41211237596712912": {
+        "product_id": "APLUS_UNIFIED_BO_GOC_STANDALONE",
+        "status": "released",
+        "license_id_hash": "33B47A9A00046CAACCD9D5BA6093332642395FFC386733DAB2DDDBDCCE83787B",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "E9B6D29881346FDA8F44AEFCC2231A72D5879599729032361D0D1C620C0AF8BB": {
+        "product_id": "APLUS_UNIFIED_BAO_RANH_STANDALONE",
+        "status": "released",
+        "license_id_hash": "948F9262ED198F2E20E11F6C0A723C2489CCC9D76822BEB7AED736004F683499",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "A7DBBA2B34E26A9728435CE7AB41D4155A8C4244A520DDBDAAA3101015D14332": {
+        "product_id": "APLUS_UNIFIED_TIET_DIEN",
+        "status": "released",
+        "license_id_hash": "A5BED5A35D93E6F81DDD0AB8EB825A2CF89315DC54C742E7A0156193B0ABF9B8",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "367F007FFEA61E21F1C704CF834766A1404A202CDA8A995C1919B5859F5B802F": {
+        "product_id": "APLUS_UNIFIED_BAN_LE",
+        "status": "released",
+        "license_id_hash": "264B39DAFF983CD5E252DAAB176BE94FB57473673736EF35FC3262F154026297",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "1858431D005805678AFBFCCAE5C9FE11D98DB118771A175970F385E7186C2854": {
+        "product_id": "APLUS_UNIFIED_TAO_TAM",
+        "status": "released",
+        "license_id_hash": "C91E02C10E59CC24E7E4DECCF1700260859EBCD5380ECC14BAC8D956366B6D49",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "9A5270943D30ADF2CFA1D9D7B70054403D07328CE11609D1D5EC4EEB96EEF46D": {
+        "product_id": "APLUS_UNIFIED_SOLUTION",
+        "status": "released",
+        "license_id_hash": "31A3F59B81681C53B70157FDEDE48996DBA0C14FE5808BBB58C3A6E3628F6A33",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "5543915DE1E7EECF7C5724C240E66FC1859F4240018D5F04714B762403F16D01": {
+        "product_id": "APLUS_RSCALE",
+        "status": "released",
+        "license_id_hash": "FD6B76EDB9BAC0318213DC5C4023BE8B2B4FBED2E9D41EEC1BFC740A4ED6F501",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "D813FED0E3D842A8135993B352617BA92C7F2C3CE57DDFD79878A31B2B6A4042": {
+        "product_id": "APLUS_OPTION",
+        "status": "released",
+        "license_id_hash": "68379591E5FBAC0762E83DFC873E68D19A5CCCF3B66DD3FABE711DA81715A5CA",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "87CF728934A9425A9F609EFC7D1FD9683A8CAAE0F35DD33814915D63608DD675": {
+        "product_id": "APLUS_A_FIND",
+        "status": "released",
+        "license_id_hash": "5E3043F33B9C5453D2EE430217A4A910DBE99EE43B487D0595AD693500255E5C",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "8912FE32A3A07AA3E19D9011C71088E5327891CCF583E86F42F8A4D7203C4912": {
+        "product_id": "APLUS_UNIFIED_CUBE_VIEW",
+        "status": "replaced",
+        "license_id_hash": "F14990BC1B730BE97CA675E1EBE29147AC852933DAB2EB890E529F82A039F53E",
+        "updated_at": "2027-01-02T08:29:07.122Z",
+        "source": "manager_license"
+      },
+      "FF27420BF102D508FF66FDA31BF1DD3EEF815093D6130375CF2799E16A03BA9B": {
+        "product_id": "APLUS_UNIFIED_TROWEL",
+        "status": "released",
+        "license_id_hash": "EDAE237412369FDAC903D964B73A11A82E07468007AF296941923C83AA485FA1",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "0F23C3E29B474631607C458F06E3BE29C2F980A2E95A69F1B1598A8C7A31F253": {
+        "product_id": "APLUS_UNIFIED_STRETCH_STANDALONE",
+        "status": "released",
+        "license_id_hash": "EDA84451657509E7EA6E5876F1188E60A45BE19A0DBE14D8EEAFBB1B68F741CA",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "E91F7A83E034C18669F778324D5F8667EF1B4EBF9208E4EB1A20D9B2C7E6812C": {
+        "product_id": "APLUS_UNIFIED_LIEN_KET_NGANG",
+        "status": "released",
+        "license_id_hash": "3EB0E3270A0E9EE24E213C95C810CDA93934044969B3BEDD2B264D6151855FF7",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "DC00F3E7E44E55F6317401069A62C0CC9CEBC594E62E57597A8F2C0B6692086B": {
+        "product_id": "APLUS_UNIFIED_LIBRARY",
+        "status": "released",
+        "license_id_hash": "EC9F7E917713BCD080B26D1B7023AB0E46EA9D78521A174F1E5A61608CDC8E89",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "4524B4795DD345B2941490347B0BF7A028873827F72A51730A36C9D26BE17343": {
+        "product_id": "APLUS_UNIFIED_DO_DAY_STANDALONE",
+        "status": "released",
+        "license_id_hash": "F9B2D61DCF0A65B26D812CE74E61AE62142CAC5928D8DB102BCBCDDC1EA7A528",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "76DEE95E8F692289A5BA1CD052B7E1523BF87DF6F4FE3C87CDC327B10700BF7B": {
+        "product_id": "APLUS_UNIFIED_DC_PRESET",
+        "status": "released",
+        "license_id_hash": "3B9335DDA8EED44D44A7CDF656F270B8E8B511254B050B739B64C6ED67A09967",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "7376B4E933E76111DCF30D80C2C5671CBCB37D9AECD37B5048EC139F07BE87CB": {
+        "product_id": "APLUS_UNIFIED_COMBINE",
+        "status": "released",
+        "license_id_hash": "47095E10A513CB5C95FFDFE26CA222243339A354AA6FD0234177C7CC3A07107D",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "3BD67EC07811FEFEF31BD0A89A4543CE35758C957196D791CD61A3C1D3006E1D": {
+        "product_id": "APLUS_MCOLOR",
+        "status": "released",
+        "license_id_hash": "B6EDE67790CCAD403B5AF77BC9B356C02E6DC9BFA921A1C558CD9EBF129CFF2A",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "73B27F3EE04A917D2ACB6787258544531F3F76F675C82065A04876C382CE0CCF": {
+        "product_id": "APLUS_UNIFIED_DUC_KHUNG_STANDALONE",
+        "status": "released",
+        "license_id_hash": "5D495000553654FFA2CE8848DBD2642A2F9A64F90168AC298D8C57CD45290877",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "3B45002C42F9A5872A0A82CF5A80C0AD555BF608BE7CB44CFFFB569F05650224": {
+        "product_id": "APLUS_UNIFIED_KHAU_AM_DUONG_STANDALONE",
+        "status": "released",
+        "license_id_hash": "3DAA9C941F7ADD3410F85E4BBF96E93432A2A11D902B3C17EDFA5B71149E801D",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "423DD816A490D0013C495484546A0BB98B4E4891A7A1CBB0A2AB879E9E1966B6": {
+        "product_id": "APLUS_UNIFIED_KHAU_VAN_STANDALONE",
+        "status": "released",
+        "license_id_hash": "BD796B097B7BB1BC7B433144E0BB5B07401E8F327F9CF7F6C5C4E1D5CD1FD0DC",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "CFF7BA0B5701F18A99162DB1502A279D8944253FAA7887365603586FD62AEA18": {
+        "product_id": "APLUS_UNIFIED_KHU_DAO_STANDALONE",
+        "status": "released",
+        "license_id_hash": "A3D9F9AD77A22AA61ABC1C84FF6E0C4AC977EFE100B922A014CD30EFAA3810BC",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "1F2FD8D17EEE3BF3A68BE30868294F2D31F8CD725503CD301F2EE26901F58518": {
+        "product_id": "APLUS_UNIFIED_NGAN_KEO_STANDALONE",
+        "status": "released",
+        "license_id_hash": "9225BAFF4442B177A7196AABB56E38095D14F1BD581EFC933C229CBAC4E47A1C",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "BBA406DD5C16BEB2347B8FDC23B4EBC3B4DB752158431496396953DB44C57F12": {
+        "product_id": "APLUS_UNIFIED_NOI_VAN_STANDALONE",
+        "status": "released",
+        "license_id_hash": "E2E8B95AD71479E81565EC349AA9C06A7497EA472FA25B8895BB14B62F1BD19D",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "BEAAD822AFAE1A68CE183FD576671BE40F30F0034A03B587543783DCD1FDA612": {
+        "product_id": "APLUS_UNIFIED_PHUC_HOI_TAM_STANDALONE",
+        "status": "released",
+        "license_id_hash": "35B2A1B00412AFE7784F567EC218738C00B1CE21052325CCBC8C11BF6974B559",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "83388C8DC66FE3F0051ECFBF398A972FA1AA4BE183EC923D962477655F1A4706": {
+        "product_id": "APLUS_UNIFIED_TAO_CANH",
+        "status": "released",
+        "license_id_hash": "EED8B059DC85F4ADBDF672911CBED8B9DA07AC1359D3589AEC574667B76E0563",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "2F4D5B44D3AA64C668B1EAB0D852E89DE085DC8B9C5DE0E5817C426BC48E4D35": {
+        "product_id": "APLUS_UNIFIED_UON_CONG_STANDALONE",
+        "status": "released",
+        "license_id_hash": "FABA4F7B4975612C1A62FAF6EB9177606757FB13B8EACF184DC43455DB096E64",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "BDA7CE3A2CA11CC3014FC40FA6CB6D86E8F0F0595459FF643DF5F16638F6940D": {
+        "product_id": "APLUS_UNIFIED_BO_GOC_STANDALONE",
+        "status": "released",
+        "license_id_hash": "F99D9674D39CA8DDABCE89F058CC0D108A91CF75D058FB928199A390FAA88AA7",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "368249415F2DE4CD7DFA7B95FC883ADCE22E90811A664ABAB94845314369D9A7": {
+        "product_id": "APLUS_UNIFIED_BAO_RANH_STANDALONE",
+        "status": "released",
+        "license_id_hash": "475CE3D0B70AF6E49BBAF7F5A7C8ED3D208CA52D1AE58AC3F170A41F8AEA1D56",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "214B7A2A8179C18ED7084BA60701D3CC897A204027E5AB4656B3EB573D4F935E": {
+        "product_id": "APLUS_UNIFIED_TIET_DIEN",
+        "status": "released",
+        "license_id_hash": "559D6C6C7DD438D4D9677923200E5E22C72D6C1A6270100E4827DB9A5C311D52",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "5AB785AAD468EF61E4B153D9AD14394890122AD0F6D269AD19E0BD5368F232E6": {
+        "product_id": "APLUS_UNIFIED_BAN_LE",
+        "status": "released",
+        "license_id_hash": "E34A1B8F42425DAE2164E033CB3E79BD47F8424986464848A56465D04FB2EF0A",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "E97887358152FFD6136A07D222BB6A8243BEDBD393834009F2AE23122FB19D06": {
+        "product_id": "APLUS_UNIFIED_TAO_TAM",
+        "status": "released",
+        "license_id_hash": "4F28D3C7BA44523DCECCF076A5F42FA8B17CC9AA61746A2DED2CF91D82E3FB7F",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "0B187D57647B8C5BA8980E781FF4924750A97B251C47BD557C8CBF6E597B7A92": {
+        "product_id": "APLUS_UNIFIED_SOLUTION",
+        "status": "released",
+        "license_id_hash": "A4918E5FF9FC706AFFEA1C100D80D420A3205C19D3CE1229505F1B0CADD7FFAE",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "2A74266D801A1E5ADE48C50C3BFEE1056A2B25930DCF8A1AD0F4675F7AB1DCC0": {
+        "product_id": "APLUS_RSCALE",
+        "status": "released",
+        "license_id_hash": "1840D19DF01EB17D3C77D826A40B58F3EA742E68D97C393FD20B229ACB99C125",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "4BDF9E73707A5BE6BB3B23F962F2A0ADA423D4406AE67FCEE515024FCF95A6A1": {
+        "product_id": "APLUS_OPTION",
+        "status": "replaced",
+        "license_id_hash": "D053A6417E16418D4A190E3299A25BD204355BAE15CCDCB08A85D2B72A3A5C61",
+        "updated_at": "2027-01-02T08:29:07.122Z",
+        "source": "manager_license"
+      },
+      "DEE6A6861B90FE5C71630B173A24BEDF7A7EBEE58FFFCFE0FF175A62549C473E": {
+        "product_id": "APLUS_A_FIND",
+        "status": "released",
+        "license_id_hash": "E1BC6E9998A419E7D9AD6D4287795457DE6E2111B20178678CBBF51442D87FA6",
+        "updated_at": "2027-01-02T10:44:05.226Z",
+        "source": "manager_license"
+      },
+      "FF12EC9A4502507F5D560DE605A7F55080DCF5A37E777461FEAA7AEB47AD6EF7": {
+        "product_id": "APLUS_UNIFIED_SOLUTION",
+        "status": "issued",
+        "license_id_hash": "7B07154D7F826E060EBD8E34E0FBA38AFE5090238A37E743B42A8A5381C4288B",
+        "updated_at": "2026-12-31T06:26:29.609Z",
+        "source": "manager_license"
+      },
+      "760B45120D33AEAC7FAE1505E36B1ED724CD7E05993BB6AE0EA52FA612818606": {
+        "product_id": "APLUS_UNIFIED_SOLUTION",
+        "status": "issued",
+        "license_id_hash": "762AC59A2224CF1F543196F2AA64B8156F0625D317AA9BB14C5E28E0DBB0EE26",
+        "updated_at": "2026-12-31T14:28:34.605Z",
+        "source": "manager_license"
+      },
+      "5812F05FADA4EDA93AEDC136BF8F6FCF7C6F5AF4DAD9AEA2953930C4AD193976": {
+        "product_id": "APLUS_UNIFIED_CUBE_VIEW",
+        "status": "released",
+        "license_id_hash": "131BEF4FA940ED4E37AA73E30AB9974562B4BD42C297A5CC91503418001851D0",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "0BAB3BEC49411AD0F36DD0C37D9730B8C45C96C753D96739936A9C369562AC3C": {
+        "product_id": "APLUS_UNIFIED_TROWEL",
+        "status": "released",
+        "license_id_hash": "AB19544AF574311BB1EB8B6D7BF1DAE609AF6DA9089577F8169C8CE1AF7AE8CD",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "6C1F6C2B6D2B33DA43CB977D08681ECCB4729E64C64EAD77C05051724DA8917A": {
+        "product_id": "APLUS_UNIFIED_STRETCH_STANDALONE",
+        "status": "released",
+        "license_id_hash": "DEBDCC6A9AD95823F527B9FEE84F90CF34E5B1770D2BCDC8F6DB47F435051CDE",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "15AA4E0A038A9F62EBBA223DD1FEA1415F76A3C10C58F24DEF92CCEBDB0F0EEE": {
+        "product_id": "APLUS_UNIFIED_LIEN_KET_NGANG",
+        "status": "released",
+        "license_id_hash": "830272AEC53FFB1F7D74F0BE81A96A5C5A20BAEB269442F183D09443988634BE",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "BBB63CC16EAD7BA64381C2804F4F56A57584CA4126C3EA736604D0A33EE6146B": {
+        "product_id": "APLUS_UNIFIED_LIBRARY",
+        "status": "released",
+        "license_id_hash": "2F64FB213651EE260679D84B2255EAF6669E153807AB7B699CEEB1F2AC74E8E5",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "254BD402153821F1D75D2A2B680A631A82DF210D70AF6EC5264749050B891822": {
+        "product_id": "APLUS_UNIFIED_DO_DAY_STANDALONE",
+        "status": "released",
+        "license_id_hash": "106B21B6EFFE45F154292C415DB0C65CDA0A58E5BDFF815F806CEA22401E2601",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "0CC50B0B2255AB829E6742C5AA35DE804C1E0EC8F7C9DB4DD7E03A227D781FF1": {
+        "product_id": "APLUS_UNIFIED_DC_PRESET",
+        "status": "released",
+        "license_id_hash": "4578C953FB9066B8065A9B56FFDECFC1AED542733BDC1FC917B86F84046CD437",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "49B5908C4ADFD9EC902DF925494FE9D25CAD68F7CC17FB2F0913131BEB2BC12B": {
+        "product_id": "APLUS_UNIFIED_COMBINE",
+        "status": "released",
+        "license_id_hash": "8B905B3904870335A3322B90B01F51C1406D66EF13B0AE4B0AC4F1534F0AF855",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "5E80822540DBB19A897827E3B526696182DF54FF2A55CF8EEB057DFF46C5BE9B": {
+        "product_id": "APLUS_MCOLOR",
+        "status": "released",
+        "license_id_hash": "57FDA85A0E07EA680C3F123A9F48797F43D5CC58020592D431B6DECC7BAA5AC8",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "BB4DCBE00E446C5E872A0C16539BAD1AF6AC9493B8FDA423B5D82E871F644533": {
+        "product_id": "APLUS_UNIFIED_DUC_KHUNG_STANDALONE",
+        "status": "released",
+        "license_id_hash": "E68CF60C26B3F00065651527FE9AC17AD385F2733FA44D7D25CC4D3984FB07CB",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "A129F33D381C5C76AD8CC9A13FDFD96A6B4B8F684D6F73DC8D507C722AEFAC58": {
+        "product_id": "APLUS_UNIFIED_KHAU_AM_DUONG_STANDALONE",
+        "status": "released",
+        "license_id_hash": "E655516A9B45A2F895688565976744AAFF4BDF87408CFF257224CF33FF14A1B9",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "14A56D6E059B97191149EDD47EB87B26E6E6CF21F8DCF836874510CFE48EA818": {
+        "product_id": "APLUS_UNIFIED_KHAU_VAN_STANDALONE",
+        "status": "released",
+        "license_id_hash": "54BF6B6433CFA37FFCEA703082C8F1E1669A0E60AE0FCBA85918EA642A58B97F",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "5E2436A84545573FAFF683DE0CE8A8D7EEDB00A0EB09413D760562A7BD15001E": {
+        "product_id": "APLUS_UNIFIED_KHU_DAO_STANDALONE",
+        "status": "released",
+        "license_id_hash": "3D2062BC891627D8255BFAC4344BEB0643B0501C5F4508E5AD89FA1DC2E8B9CA",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "B567A5A1B10BD377A3D699B34449B72ECC97D754C026863A40DA9585832D4475": {
+        "product_id": "APLUS_UNIFIED_NGAN_KEO_STANDALONE",
+        "status": "released",
+        "license_id_hash": "AB935393C148906864AAC34461107E7C8685B14CF66167CDBF5890AD92292149",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "5B15778C91832910CC93A03E0BC1232035C08C65C07486663A1580B1C3303936": {
+        "product_id": "APLUS_UNIFIED_NOI_VAN_STANDALONE",
+        "status": "released",
+        "license_id_hash": "038728573B3C91FDA32D7EC517A1A68A2555CBBC2545AA1A6B8EE5A7EB2FF44F",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "4CE9D1FA73C79B073E988FA8BFF3C1CCDE2C2CF1F281194F79B7A0D2EEC860D8": {
+        "product_id": "APLUS_UNIFIED_PHUC_HOI_TAM_STANDALONE",
+        "status": "released",
+        "license_id_hash": "2F50B5ED89C1589A6D60246F3B98485EDC9F143672348B21E20756841956FF0C",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "51C3730D360CC8288B7C9D7ABE929DA5A349DA6DD44096BE9E1BD1A3F1E34E05": {
+        "product_id": "APLUS_UNIFIED_TAO_CANH",
+        "status": "released",
+        "license_id_hash": "BCD67D024E8B429740DF5120E62DC145EABBB3B3B58854E72DB5C1EB39D31719",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "C6773649E247DA62D489A33093EF03D0E2C4E6980F57A0A591481D59F95A98AF": {
+        "product_id": "APLUS_UNIFIED_UON_CONG_STANDALONE",
+        "status": "released",
+        "license_id_hash": "687EF8D452F407B26F0EEFF55AE6B3724F6E6047F20348D15B291D4409674E35",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "D4C34162F7AAB3C5E61718E0913C756C07A45709E465B36343BDA0D876288534": {
+        "product_id": "APLUS_UNIFIED_BO_GOC_STANDALONE",
+        "status": "released",
+        "license_id_hash": "AA47D6FD8D3BE5B7517B5BB5CFB1632E179897119423C42B2960153D8096AF24",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "14227C91A298633270BDB689DCC56046A5FA952AD1A51F1A6F8E962626CFA455": {
+        "product_id": "APLUS_UNIFIED_BAO_RANH_STANDALONE",
+        "status": "released",
+        "license_id_hash": "6ABD50D4126A0E29E2BD656B43B9ADF2FA3E012539D77C0B61E47F405A04B662",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "3BD17F7BD525B0EE54CF9144442B6874FEC0290E20C232B1691B17444716E1BC": {
+        "product_id": "APLUS_UNIFIED_TIET_DIEN",
+        "status": "released",
+        "license_id_hash": "0D52266C554D7D13FE0C5ABE02749B0F0548EF65ED2B8036A342B1E3075C419D",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "6786A3B2BFED3EBDC2320E44B9F680492F493994E1A1BDE9B154916A5A21BCDE": {
+        "product_id": "APLUS_UNIFIED_BAN_LE",
+        "status": "released",
+        "license_id_hash": "A945CB9768D217F9ACAE0FA1CCE48D691A0AEFE9466DC97F9028C9D2688944A4",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "5A1BA29071F1FDF89C1C3C3443802A95B5B6DA1A1ED17039B64BDF6714387CB4": {
+        "product_id": "APLUS_UNIFIED_TAO_TAM",
+        "status": "released",
+        "license_id_hash": "18F853DA2134999A7EE086F48641AE91FC6ECEE4825A24C3F096CBC7A4548B4A",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "A79F987771C2866476640E4FF6C1800EB8D3B505F3AFFFEFA76CA8FC3E119DBE": {
+        "product_id": "APLUS_UNIFIED_SOLUTION",
+        "status": "released",
+        "license_id_hash": "C79566D78E202EDF3317403AE719944CCF6DB6B38789B684DA317B8025AB6365",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "C238B96D19E091FDD2B7DC84F3DFDC54CBCDE114D38D8AB666C7D8BFF88F00A0": {
+        "product_id": "APLUS_RSCALE",
+        "status": "released",
+        "license_id_hash": "35B0F2CE98CF641508134E4E0365563D3FE39760D6C4A54C1FABCC4C1754F5D6",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "2A4C0600787803AA4D1811D581805387F19EDFE8C9EF4FE77D66AC6ABBE6EAA8": {
+        "product_id": "APLUS_OPTION",
+        "status": "released",
+        "license_id_hash": "75CD401B46640D4D61F17B0FB4BD054B365BA1F18E9A9EA954E8C3C56457D644",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "1FC5B48CA7C90F1E6325660668A29954766B3DC790C4C461E5B9BF51A83C10D2": {
+        "product_id": "APLUS_A_FIND",
+        "status": "released",
+        "license_id_hash": "3BA18769E077C93206D8181F8ABF25DE8B39F30E18406CB79241E8E93CBEE0F8",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "31D3BAB511D0CBBFAB79D22660AC9579E1D76E425D8166642BC189157A344EF3": {
+        "product_id": "APLUS_UNIFIED_CUBE_VIEW",
+        "status": "replaced",
+        "license_id_hash": "23ECB3659B969D3B0031CAB4C91FA97DF648F5EC1C7F1F75D37C946A68D17FE8",
+        "updated_at": "2026-12-31T01:32:15.536Z",
+        "source": "manager_license"
+      },
+      "5A4A20EFA7A07E2C9ADDF561E980F68E749B61B43E93E1DD366419BC9B8EBD70": {
+        "product_id": "APLUS_UNIFIED_TROWEL",
+        "status": "released",
+        "license_id_hash": "88081CDE76FC2A340876432082100CC08F5590360F1FCE1B2057630870E80774",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "EB6D34ABED548F2750D3E257CF89250104144B525F7844A4495CD4251D8A90A8": {
+        "product_id": "APLUS_UNIFIED_STRETCH_STANDALONE",
+        "status": "released",
+        "license_id_hash": "7C09E683C5AB16986529779D69BF4BC3DD4F8AE641F6574015A510C0B41BC42A",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "2295813AEF668EDE2337C4BE07F324DBB3B8E93792E3BA579586F0BB44A00C1E": {
+        "product_id": "APLUS_UNIFIED_LIEN_KET_NGANG",
+        "status": "released",
+        "license_id_hash": "525CBB751F77B7E58A21587CD5ABCAC7502AE251F870EB08EF61431BA7D05410",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "1ED48290C57B629485186A6E06180A8E2D3E2D9D47FEA101B933760388F8EDFF": {
+        "product_id": "APLUS_UNIFIED_LIBRARY",
+        "status": "released",
+        "license_id_hash": "5B02831557A605EA7E44DC8CD677114BF8263D9A31A069943960EAB003378597",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "E24614F3D6EBD528F3E7493F7652031283E29867E6E68A33EE4297615786EF7B": {
+        "product_id": "APLUS_UNIFIED_DO_DAY_STANDALONE",
+        "status": "released",
+        "license_id_hash": "8C7CDEDBC902E36B99D8CEFFFD9582FA33A716C957759B202EB255BAADF29829",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "687E22C8DE6134209BFC2967E9F59E05B6A0B7F5DEAC9201A692AC9E726161E7": {
+        "product_id": "APLUS_UNIFIED_DC_PRESET",
+        "status": "released",
+        "license_id_hash": "41AE54AC3EFF85262327E6CDB18628CB47E7F2853020CC3987C893F8AA76E3A7",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "B25608D9B85E60B929E23DC5605693EB47F69ABD47B79DDC1D7B6FEF44148E1A": {
+        "product_id": "APLUS_UNIFIED_COMBINE",
+        "status": "released",
+        "license_id_hash": "BA1BD0865FEDA57897E33722673531484269A86F5F7B1BA54E5CE051FAD902BC",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "DA31D2445AED89DFB37FB0CAD72B33738C6671AC262E729374B4078C9DC61096": {
+        "product_id": "APLUS_MCOLOR",
+        "status": "released",
+        "license_id_hash": "14E60D85A822F14C87258CA6B33E805AC0914070DD10A9A625FDC10326585869",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "28850FDD4658D7AFD0BA41B4D638706C063E74CC83EBDBAFEB8A01BA645020E2": {
+        "product_id": "APLUS_UNIFIED_DUC_KHUNG_STANDALONE",
+        "status": "released",
+        "license_id_hash": "1664964F9858FD6835F175D1EDE4C8D77CC345972FFDAF336070E0AF4156B0AD",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "8BE97481760FA3C4AB70D6A03382C8B690FBE7953215EAFF2535EA68F3F9C474": {
+        "product_id": "APLUS_UNIFIED_KHAU_AM_DUONG_STANDALONE",
+        "status": "released",
+        "license_id_hash": "E89A55CB31764186D9F02E9A5524A73A1F02F41D3B94E9CFBD218CBCCF63E1F7",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "8F7D6ABE4919980A3446D2178957D8F4D92AFDBC697AC83CD6F8EE9407B2BF24": {
+        "product_id": "APLUS_UNIFIED_KHAU_VAN_STANDALONE",
+        "status": "released",
+        "license_id_hash": "74CAA38466571C2DB58175A51FFE9EF0341F4E4BE282E8A3F74634F006031A38",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "70146B165F5F98A2EC784DEF23D2F627D1822E66112C03148822E4B6EB9801A7": {
+        "product_id": "APLUS_UNIFIED_KHU_DAO_STANDALONE",
+        "status": "released",
+        "license_id_hash": "EC5DE46FC6A8F9C1527FEE841A9FE9C19E4095D32595F7977796530A1A76772F",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "E84FC10C7F47EAA1E7C76E8714437C2C7D7D483B954F3C98CC09A52C6825FA7A": {
+        "product_id": "APLUS_UNIFIED_NGAN_KEO_STANDALONE",
+        "status": "released",
+        "license_id_hash": "E20D57367B1BE50A43C54EC1F2150DC53D302E088DAAD1AE538FA01E2C030720",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "330506DE35A6B1AF97F3429F6872890FBC4BA51202A7D2FB57C1A52AE0434FB4": {
+        "product_id": "APLUS_UNIFIED_NOI_VAN_STANDALONE",
+        "status": "released",
+        "license_id_hash": "914E932459951A32F70A290AA05395270029D928CA05DF1FD3F3FCC66E2F87E2",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "E1933FDE61C2B8B2A1D2C384D7916D2A8A3809A7AF8BC3C46FD19084F17AB3D4": {
+        "product_id": "APLUS_UNIFIED_PHUC_HOI_TAM_STANDALONE",
+        "status": "released",
+        "license_id_hash": "A322A48BDB160F441B98CBD2A68266F68D91A67C363A356BC39A25273AC29B81",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "59FDF3A6CB199A3926D9025EC661F8C43E012E868C7B5CBE244D7D09947061C8": {
+        "product_id": "APLUS_UNIFIED_TAO_CANH",
+        "status": "released",
+        "license_id_hash": "F10AFED0F8D0902E5FDEF03A3EF4E189F8AA9AAF8CB029B9A69067CFA269B085",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "7081A7CC3E147282298A1801A6E1856DCBB0D1CD4C7ACF0852244CFCCD83FCEC": {
+        "product_id": "APLUS_UNIFIED_UON_CONG_STANDALONE",
+        "status": "released",
+        "license_id_hash": "75BEB28F4F2A9A2062D70333E6101CD43AFFC03A085DF737567624C2645FF5CA",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "77EC1355E936312DF07D29FAC5B4B3F975C3BA01E69F2026CBD4EB8E740A1D2B": {
+        "product_id": "APLUS_UNIFIED_BO_GOC_STANDALONE",
+        "status": "released",
+        "license_id_hash": "7DF09E3A8223ACF2C8FCFC4FE0E34148C3DA81E569E22D0114DB4E175DACF80C",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "272C5B917E666C490A439005D82CA2B799B24517BA8F3B322E7E8A50C947F4C5": {
+        "product_id": "APLUS_UNIFIED_BAO_RANH_STANDALONE",
+        "status": "released",
+        "license_id_hash": "1F838948F0296FF8ACEE0F16FF6DDF8197ECBB2DD544534E52071F943D17C22A",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "7B01D964C203191C761B72AD7D678D1E4704A419F0CFB98581CAD7D404DD997F": {
+        "product_id": "APLUS_UNIFIED_TIET_DIEN",
+        "status": "released",
+        "license_id_hash": "CF9BA1702839191C1EA4CF8E5AD0AEA151AD89A584409C6787932E0668364A50",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "66AF01E0CCF395B9313E4ECAE30314CB80A74B158259170369CEB670500C1C7E": {
+        "product_id": "APLUS_UNIFIED_BAN_LE",
+        "status": "released",
+        "license_id_hash": "46A6F5B18F5A6D1B12C99A82962F2039EB2D8AFAFD4A7B5B57BA57742E60B1BD",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "88F2B4C9C0A21DC38DD2F6B112D57D1BA34C7DFACA1313702112EF0F76F52065": {
+        "product_id": "APLUS_UNIFIED_TAO_TAM",
+        "status": "released",
+        "license_id_hash": "36CAE47CD37627C7CE05982A714CA2092ED1FBDE23C45A3CE05A8719892CEB7C",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "39F1387FE461A7B5EC2DDACE4D5687EC9E059541F4C97F8B36EDA24680CCB12B": {
+        "product_id": "APLUS_UNIFIED_SOLUTION",
+        "status": "released",
+        "license_id_hash": "36A42036B56FB3F06F6BFA400094C5AF4E6A3B54B461E407832FD21D8B0BEC01",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "2E35975FC1EDB2A89EAB4D236C55BEC997281DFD06365CE88E4B0698B2DBC24A": {
+        "product_id": "APLUS_RSCALE",
+        "status": "released",
+        "license_id_hash": "0A7EBAD29A1BDAFC9DB2424541726F31FB439D72DD8B731D2021AEDC6056D99D",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "FB597996EF18D43B10F33B0A4A836E989F155A1F6AE4A72A69F305FF5D7CEEDD": {
+        "product_id": "APLUS_OPTION",
+        "status": "replaced",
+        "license_id_hash": "DF1A188A9841E9BC77DB7B6D95EC257A7CFCA48285E6AB76E83C2390E8FEA5A2",
+        "updated_at": "2026-12-31T01:32:15.536Z",
+        "source": "manager_license"
+      },
+      "E61CD8C49FA3A0B6589B8F6F161FD88E6A32A9D859269C4B325A9322DF7AB781": {
+        "product_id": "APLUS_A_FIND",
+        "status": "released",
+        "license_id_hash": "901A7BCB62898C6DCCE917B5ED0BEA85C4BF88F1F320B9B27A951A02639394B8",
+        "updated_at": "2027-01-02T07:32:08.428Z",
+        "source": "manager_license"
+      },
+      "EF04B6875ECF5349C3767BD104F8FEE2324E8E463CC7140A5437E27918872969": {
+        "product_id": "APLUS_UNIFIED_CUBE_VIEW",
+        "status": "released",
+        "license_id_hash": "C32EB31ED76A63FA4BF9175988AAFDC83EA29F1BF4278E131827AEFA740BBEB7",
+        "updated_at": "2026-12-30T06:54:46.892Z",
+        "source": "manager_license"
+      },
+      "20A9CBBDDC2F0F00F23A479B95B135A9187A23239F913D7E26F2FB1A8A653E45": {
+        "product_id": "APLUS_UNIFIED_TROWEL",
+        "status": "released",
+        "license_id_hash": "0C75317B6C1E8079AB5728B8C6250E3CBEAADB4DE9146025768E53BFE711BA84",
+        "updated_at": "2026-12-30T06:54:46.892Z",
+        "source": "manager_license"
+      },
+      "2217857F85746322191B46FF1194EEE1BEB4653EA8CC46758E9082D09460AA7F": {
+        "product_id": "APLUS_UNIFIED_STRETCH_STANDALONE",
+        "status": "released",
+        "license_id_hash": "EC2BAA8D871C2F4F7C7B8D1DFF7CB8F3B16422D2F8E6AB3652BEB03B34DCB0E7",
+        "updated_at": "2026-12-30T06:54:46.892Z",
+        "source": "manager_license"
+      },
+      "D2A65C6EBF14256828D17975110949B931D5BB2A2160737A713541E51D626848": {
+        "product_id": "APLUS_UNIFIED_LIEN_KET_NGANG",
+        "status": "released",
+        "license_id_hash": "6E3AF7BDF068161E5E74B5544680E8E10009278AD73B6BA5331839C965C74502",
+        "updated_at": "2026-12-30T06:54:46.892Z",
+        "source": "manager_license"
+      },
+      "97B8F938C0C1FA26FA2035E3031751D163C79CB6905FAAAF7CF261E7141DAF33": {
+        "product_id": "APLUS_UNIFIED_LIBRARY",
+        "status": "released",
+        "license_id_hash": "49188BC216BFAC6E1DA1D5D79E4314F2301F30A57C779BE3EE779D2C91D6983C",
+        "updated_at": "2026-12-30T06:54:46.892Z",
+        "source": "manager_license"
+      },
+      "DA67DF3C82E4A089AA5BFBF793D0F7E8530723609C48EA753884E50B2C2CA54B": {
+        "product_id": "APLUS_UNIFIED_DO_DAY_STANDALONE",
+        "status": "released",
+        "license_id_hash": "4BDE178238C9291D31E156D00CB168C92C9D73C92FD1BC753B9005A523FC3407",
+        "updated_at": "2026-12-30T06:54:46.892Z",
+        "source": "manager_license"
+      },
+      "58B51C783ED76D0BF701BC5FF126978F389EFB17A46169C2D927C87EDEA9A4FE": {
+        "product_id": "APLUS_UNIFIED_DC_PRESET",
+        "status": "released",
+        "license_id_hash": "02BD14136DB86AD5E5683E232A5CA145A521CCD664F69C4BA96F2EC564A35231",
+        "updated_at": "2026-12-30T06:54:46.892Z",
+        "source": "manager_license"
+      },
+      "450104D23776D9696A90A78A3EFDEE4AB8379458E895336CF0DC4FB1878B076C": {
+        "product_id": "APLUS_UNIFIED_COMBINE",
+        "status": "released",
+        "license_id_hash": "AE1317B621A087B89C6FE5BADC495D1C6D8877ABEBC7CE31D7CA138E358754A1",
+        "updated_at": "2026-12-30T06:54:46.892Z",
+        "source": "manager_license"
+      },
+      "8CF71AD891F49CEEE092F8B21390D4D9B489CEFB09DF2F811C86FE020B9559B3": {
+        "product_id": "APLUS_MCOLOR",
+        "status": "released",
+        "license_id_hash": "9839D46B6A0177DB8A987F80B9D3F00C59BA3D9FA1CDE2AC7823DDAAF0118E16",
+        "updated_at": "2026-12-30T06:54:46.892Z",
+        "source": "manager_license"
+      },
+      "44CA8FB282D27BFC6A775FFC04E5DEF5F09165CF9DCEA19F6EBCC291A2DCADB0": {
+        "product_id": "APLUS_UNIFIED_DUC_KHUNG_STANDALONE",
+        "status": "released",
+        "license_id_hash": "258FB333A2E65691BB8CDDAAE90C4DB2D3CC6B16504FA605096DE45C25CF0F35",
+        "updated_at": "2026-12-30T06:54:46.892Z",
+        "source": "manager_license"
+      },
+      "C121C1DA580D08AD7840F70FD1045BFDFA1713EE282A7591FD6E1DCD5098C967": {
+        "product_id": "APLUS_UNIFIED_KHAU_AM_DUONG_STANDALONE",
+        "status": "released",
+        "license_id_hash": "E28A20C75C2E08BCA758DEE18CAFB0E1C8EAD8A7F063CA3FA900E78512C3F7A1",
+        "updated_at": "2026-12-30T06:54:46.892Z",
+        "source": "manager_license"
+      },
+      "5F13D16969EBA2D0B1F897FF980A61EBB0ED37A3877151241B85AE83F5202370": {
+        "product_id": "APLUS_UNIFIED_KHAU_VAN_STANDALONE",
+        "status": "released",
+        "license_id_hash": "C9C563925E0EFBB59FBBB888DC6AC881E2F5E9BCE71D1341EB7B0409749E056A",
+        "updated_at": "2026-12-30T06:54:46.892Z",
+        "source": "manager_license"
+      },
+      "F06D0E2AACBCFA8F1DA9E75A5137A1952BDE598A772B3D5DF697340B318EC00B": {
+        "product_id": "APLUS_UNIFIED_KHU_DAO_STANDALONE",
+        "status": "released",
+        "license_id_hash": "7AC9A4474084A06101E4BDBBC75D485D55BD9E19A39AEE51E632FA26891BA2CB",
+        "updated_at": "2026-12-30T06:54:46.892Z",
+        "source": "manager_license"
+      },
+      "A3A4DAE22E89AA44BE5F776DA4EA11158D9EA762D83AD5D74B63775E16C89BED": {
+        "product_id": "APLUS_UNIFIED_NGAN_KEO_STANDALONE",
+        "status": "released",
+        "license_id_hash": "87563A078EEC915B310C710B8CDC3444BB3790FD4CD575CC65FEA2E8C5CAC793",
+        "updated_at": "2026-12-30T06:54:46.892Z",
+        "source": "manager_license"
+      },
+      "3E184817A6D7C6DE4F4B6CB482712378D336A96C27A34338A096FEE7442A2A30": {
+        "product_id": "APLUS_UNIFIED_NOI_VAN_STANDALONE",
+        "status": "released",
+        "license_id_hash": "490812B091315D83E1B0523B3792C1548E76B2E2FAC87B15219DEA0411B5615D",
+        "updated_at": "2026-12-30T06:54:46.892Z",
+        "source": "manager_license"
+      },
+      "D66A43F5F54B507F6D58F06AA5D60B8127962284430EF3F05DF3E835E384F8CB": {
+        "product_id": "APLUS_UNIFIED_PHUC_HOI_TAM_STANDALONE",
+        "status": "released",
+        "license_id_hash": "A497236B76511068F79C96AD4719A76F5A2EBEB74AB6ABD5D16851899028DD78",
+        "updated_at": "2026-12-30T06:54:46.892Z",
+        "source": "manager_license"
+      },
+      "AFC9957ABD2AEA2E5F6A884CC2F12AF6DC149BA2BB054404F35058FE92D70C80": {
+        "product_id": "APLUS_UNIFIED_TAO_CANH",
+        "status": "released",
+        "license_id_hash": "DAFFE7821B5445B248321CE3A7F71982DBB253B95ABE40531DB4565020D00FE2",
+        "updated_at": "2026-12-30T06:54:46.892Z",
+        "source": "manager_license"
+      },
+      "D871785F683DAB7CC714CD25DAEA166CB5968A1F5E506181E92915227BAD416B": {
+        "product_id": "APLUS_UNIFIED_UON_CONG_STANDALONE",
+        "status": "released",
+        "license_id_hash": "4E7FD00AD875929811674540A38484EB8CEC8699944331160C55372281CD45BF",
+        "updated_at": "2026-12-30T06:54:46.892Z",
+        "source": "manager_license"
+      },
+      "6977BA52FDC785D9EB503AC420C4DF703D0F5C54BE94D9524DE75E4666A23272": {
+        "product_id": "APLUS_UNIFIED_BO_GOC_STANDALONE",
+        "status": "released",
+        "license_id_hash": "8FE8938074022E894ED4488420EB78A59A40A70A3DC2192C7D1E7E96DD630378",
+        "updated_at": "2026-12-30T06:54:46.892Z",
+        "source": "manager_license"
+      },
+      "27A5E4972D851ADFBE77D7974446B586BE1C5397325861536A77E45C16011552": {
+        "product_id": "APLUS_UNIFIED_BAO_RANH_STANDALONE",
+        "status": "released",
+        "license_id_hash": "82554EFE73F4470B11C9AF27A770B962DF4E4543AA76107C7939B151178CAE43",
+        "updated_at": "2026-12-30T06:54:46.892Z",
+        "source": "manager_license"
+      },
+      "AD7943003E303BA207E27491C16C96381485B705580CEDB37795CA9416268F48": {
+        "product_id": "APLUS_UNIFIED_TIET_DIEN",
+        "status": "released",
+        "license_id_hash": "AF5012F03DFCBB8C45EE6FB6DCCEBE26A76733D7076163AE5824934BDC1050C9",
+        "updated_at": "2026-12-30T06:54:46.892Z",
+        "source": "manager_license"
+      },
+      "FD4FCCF4C0575024664F035B29C02804CA2469CE6ACC9879BA282308FFC7D984": {
+        "product_id": "APLUS_UNIFIED_BAN_LE",
+        "status": "released",
+        "license_id_hash": "E5B0BD4484CBC90B3BC58E44B0174CAB07D1A9C094A6BFB0FD60C208145F31BF",
+        "updated_at": "2026-12-30T06:54:46.892Z",
+        "source": "manager_license"
+      },
+      "F188299A3E7D1DCCA160273E64B0D7ADBFD2FEDBA3C13ECC5F66A1123059C951": {
+        "product_id": "APLUS_UNIFIED_TAO_TAM",
+        "status": "released",
+        "license_id_hash": "CB9D038CA72CA28F783D4C6D31AA9B902F78BBCD2024BAD92FDEDE7ED90C5DF7",
+        "updated_at": "2026-12-30T06:54:46.892Z",
+        "source": "manager_license"
+      },
+      "11B296D5B323AB6AF689C0BA5306F4554BE32C20D1673D772D6DF78691C56EA3": {
+        "product_id": "APLUS_UNIFIED_SOLUTION",
+        "status": "released",
+        "license_id_hash": "8A1942689AB1DCBD57C13118C043F31038553AD190BE945224565768579CD71F",
+        "updated_at": "2026-12-30T06:54:46.892Z",
+        "source": "manager_license"
+      },
+      "AE62656080BFE1C13DDF39DBBC6A9A60D1C511C81534A19C1A0CB34138181F49": {
+        "product_id": "APLUS_RSCALE",
+        "status": "released",
+        "license_id_hash": "A0B381529FA97C30CA9D1BBDC6D0092BA3792589A7FA1C177308CB6DFDD6F6EB",
+        "updated_at": "2026-12-30T06:54:46.892Z",
+        "source": "manager_license"
+      },
+      "FF6BF5C2566E188BDF2E723BCD495A376675EBDC83C3BA85C33126F7905971E2": {
+        "product_id": "APLUS_OPTION",
+        "status": "released",
+        "license_id_hash": "5C5A9514375AF1023457B3F36040782E56C6391DCA8C5ACFC2007D63E5D36253",
+        "updated_at": "2026-12-30T06:54:46.892Z",
+        "source": "manager_license"
+      },
+      "2A677A33A7896A25680290269F8910736C7C0AE93B9C331642E23DD2BF73FD1C": {
+        "product_id": "APLUS_A_FIND",
+        "status": "released",
+        "license_id_hash": "9E9861CABE5573C9F2D825142F707E91B8F6458171B54A76B5DF8F9DB2A07BBB",
+        "updated_at": "2026-12-30T06:54:46.892Z",
+        "source": "manager_license"
+      },
+      "670A85C2551A1FA75196038C3C64F90D5E89F628AACA583C6B9213FC2B4871D1": {
+        "product_id": "APLUS_UNIFIED_CUBE_VIEW",
+        "status": "released",
+        "license_id_hash": "2CF9ECA44C0FCA2EC8193E374FEC05D1545C2DEF795A7D8E69F54E1923E03ABD",
+        "updated_at": "2026-12-30T07:08:29.945Z",
+        "source": "manager_license"
+      },
+      "5780C83B05FC812489A684BFB6CEDF1A682760B5A107ADDE82FAA7123B7AC076": {
+        "product_id": "APLUS_UNIFIED_TROWEL",
+        "status": "released",
+        "license_id_hash": "231DEA7D6B2FBFC1B969E33724859077E27B0443C2065071E4D4101BD85B8A00",
+        "updated_at": "2026-12-30T07:08:29.945Z",
+        "source": "manager_license"
+      },
+      "F28C3F5F198CE37889BD652E94C4612BFB9D5D1D971C9584EA9742AF86F5D942": {
+        "product_id": "APLUS_UNIFIED_STRETCH_STANDALONE",
+        "status": "released",
+        "license_id_hash": "0FFC1478A1CE5F07B6A6F9EC2D12C4E683276B13F8ECA9E8845C5AFA3D4AA198",
+        "updated_at": "2026-12-30T07:08:29.945Z",
+        "source": "manager_license"
+      },
+      "B1357D4C312BF1231C7529B806ABAFCDD816D92F3163976A30D0F3B93F7A20AE": {
+        "product_id": "APLUS_UNIFIED_LIEN_KET_NGANG",
+        "status": "released",
+        "license_id_hash": "637BE4A7D7B99F73B3A46FA1BB4CA6E8F0FE901A1825BF8BDF441ABCC9F56FD2",
+        "updated_at": "2026-12-30T07:08:29.945Z",
+        "source": "manager_license"
+      },
+      "C7E2EC827F2927452E29DB44C5BD57DF6752F4593ADEFE1105016DBD4D2EF7FF": {
+        "product_id": "APLUS_UNIFIED_LIBRARY",
+        "status": "released",
+        "license_id_hash": "CB62BB55FD1E838BE1517C03CEFEAA1218362D796E48D48FB4FB3646ADF9EB8D",
+        "updated_at": "2026-12-30T07:08:29.945Z",
+        "source": "manager_license"
+      },
+      "5E77D9FB779F832026E47A2F063A92B5C46C34EE4B87054B6D216BF59881EE2F": {
+        "product_id": "APLUS_UNIFIED_DO_DAY_STANDALONE",
+        "status": "released",
+        "license_id_hash": "472088B1D5525D5F4DD2B8460C6537129908A9E4D8B2CF3F9A1E498E24C4F7FF",
+        "updated_at": "2026-12-30T07:08:29.945Z",
+        "source": "manager_license"
+      },
+      "5425D108240DC7085A9ED44F2B0D416F66B0C3076E3071F17EF22195BAB756D7": {
+        "product_id": "APLUS_UNIFIED_DC_PRESET",
+        "status": "released",
+        "license_id_hash": "00FA3D7FB1626BF816DA545124E7103D26F95013F072FA2EE9CEBF247D9B6CA6",
+        "updated_at": "2026-12-30T07:08:29.945Z",
+        "source": "manager_license"
+      },
+      "3569F15C03DF7AA2F75747613E80CBE8A4A236ACF50DFFBCC321E85ADB027BA9": {
+        "product_id": "APLUS_UNIFIED_COMBINE",
+        "status": "released",
+        "license_id_hash": "B61785F7CACF7A7C4F437E2623E32784707C34A48EB8D926B9608487E7C5F561",
+        "updated_at": "2026-12-30T07:08:29.945Z",
+        "source": "manager_license"
+      },
+      "96072C2BCC0CB3942AF1422BF5EE47DEE9070D125401A443B49581A6B0C94EF9": {
+        "product_id": "APLUS_MCOLOR",
+        "status": "released",
+        "license_id_hash": "6E1CC393B1788BD73468B3FB1F43B8F727DFB46F1580CE30DD270351C5A54B44",
+        "updated_at": "2026-12-30T07:08:29.945Z",
+        "source": "manager_license"
+      },
+      "4EC6DC23ECF91127BC89A38C15E34B96CED32CDDBAC99669D443CEEB23FE0BE8": {
+        "product_id": "APLUS_UNIFIED_DUC_KHUNG_STANDALONE",
+        "status": "released",
+        "license_id_hash": "154A8AB1047A4A03355B199C0EC52BACD159CB249A22470B6CBEE29544896F47",
+        "updated_at": "2026-12-30T07:08:29.945Z",
+        "source": "manager_license"
+      },
+      "4A25AD41DD019358A6206148E5710A272C7487C616D588A2C98F7409AB649E45": {
+        "product_id": "APLUS_UNIFIED_KHAU_AM_DUONG_STANDALONE",
+        "status": "released",
+        "license_id_hash": "5C540FC0472297BE96E5593C14F59619A7F19D41D58B86919DEF4EE044E15ED8",
+        "updated_at": "2026-12-30T07:08:29.945Z",
+        "source": "manager_license"
+      },
+      "B22D66BF440FC4941C30F9724CDB1C0A05BC8619EC7EC2D6950C6B47D2C4A9A2": {
+        "product_id": "APLUS_UNIFIED_KHAU_VAN_STANDALONE",
+        "status": "released",
+        "license_id_hash": "8F9DF6A003D0F7838AAE7C73ECF8B084E19B5908BA34FEFA567DE51125B259C1",
+        "updated_at": "2026-12-30T07:08:29.945Z",
+        "source": "manager_license"
+      },
+      "44D6929B007DF715C77EED9B2DB09A084B770A7527979F9715AE3761F00A7F2F": {
+        "product_id": "APLUS_UNIFIED_KHU_DAO_STANDALONE",
+        "status": "released",
+        "license_id_hash": "24ECC532C269F8D8D0EC633234F890E6A25493713777D29482CADD34058A47BE",
+        "updated_at": "2026-12-30T07:08:29.945Z",
+        "source": "manager_license"
+      },
+      "60CF4F672F79F43FE3B0BC11007F007207EF7B8B7277E62DF733C14948CD08EC": {
+        "product_id": "APLUS_UNIFIED_NGAN_KEO_STANDALONE",
+        "status": "released",
+        "license_id_hash": "02CB6E6497E82ABC12FF1CF0885BE257EA44A32A7C54A3F87352EADC9FEE3CAE",
+        "updated_at": "2026-12-30T07:08:29.945Z",
+        "source": "manager_license"
+      },
+      "3697D0FBC056BD5F72439EDE6B36510968AB70DFF9525F02F8A80403C3732DFB": {
+        "product_id": "APLUS_UNIFIED_NOI_VAN_STANDALONE",
+        "status": "released",
+        "license_id_hash": "FBDFBF3AC71C3F7BF5DD9C20B3DC75EE3578DE59C5FCDB98295906CF44E1D0C9",
+        "updated_at": "2026-12-30T07:08:29.945Z",
+        "source": "manager_license"
+      },
+      "C1F0625050B5274F5D99D24F0E76E45FD160EE54BD9829430998DAD04FA2734B": {
+        "product_id": "APLUS_UNIFIED_PHUC_HOI_TAM_STANDALONE",
+        "status": "released",
+        "license_id_hash": "D85DA2F183B98762987D1706734070F17853B514554760F13A9BF91C14402DF1",
+        "updated_at": "2026-12-30T07:08:29.945Z",
+        "source": "manager_license"
+      },
+      "8CC408C609179D16007AECEC97ADABB075B7CA328A69F0CDB84A0BAA41B63285": {
+        "product_id": "APLUS_UNIFIED_TAO_CANH",
+        "status": "released",
+        "license_id_hash": "42B5CBF2CBEF1DD412BA97762444ED45093BA0DD4CBF7F345B90F9B0A32D9D48",
+        "updated_at": "2026-12-30T07:08:29.945Z",
+        "source": "manager_license"
+      },
+      "F411FD5C26C34779A86DBC788CE2AE4E559E85643A223C9D3EA6364084CD8750": {
+        "product_id": "APLUS_UNIFIED_UON_CONG_STANDALONE",
+        "status": "released",
+        "license_id_hash": "E142A44B0FD4E4DE7FC7D25D5042DE42C6FDCF5B02C9AC1A32DA999F525925AB",
+        "updated_at": "2026-12-30T07:08:29.945Z",
+        "source": "manager_license"
+      },
+      "32A07955974F6058F63781274CD87ACB6E0CEE26660193C7290672B908C81F55": {
+        "product_id": "APLUS_UNIFIED_BO_GOC_STANDALONE",
+        "status": "released",
+        "license_id_hash": "246962B204F01E5F2CE69020A1C557FA16E2825897002F812ED3363252C938EA",
+        "updated_at": "2026-12-30T07:08:29.945Z",
+        "source": "manager_license"
+      },
+      "ED9768BC4897ED157084C2E2E55D15B2E47C3056EDBFA9D67081C92416BB08B5": {
+        "product_id": "APLUS_UNIFIED_BAO_RANH_STANDALONE",
+        "status": "released",
+        "license_id_hash": "337C78D1E1F45C562F8E25137EC181DFB804088091BB0CC2CA19EA5F6939F05A",
+        "updated_at": "2026-12-30T07:08:29.945Z",
+        "source": "manager_license"
+      },
+      "14316889FA35FE9D647AE1A0CDE5EA81014C460A548C35D0F42A5BE04B7E2A15": {
+        "product_id": "APLUS_UNIFIED_TIET_DIEN",
+        "status": "released",
+        "license_id_hash": "A74CFA4D4B9A389A752725B20A2C03D806D265E41B800EFCB41ACB0B396ABC67",
+        "updated_at": "2026-12-30T07:08:29.945Z",
+        "source": "manager_license"
+      },
+      "A9DE9FD5892CA19D3E618E529DCBD1579F27B0DE4DFC7AC5A6D129550C6E577E": {
+        "product_id": "APLUS_UNIFIED_BAN_LE",
+        "status": "released",
+        "license_id_hash": "9680B39713EE55C7CEFEFA5B4CE3030DC5130D995C550E27E7A5AC471452856F",
+        "updated_at": "2026-12-30T07:08:29.945Z",
+        "source": "manager_license"
+      },
+      "8FBC99BE4DE75E81A3878BC4DCF9E8777394FDB197073518F5B9A09684AA2353": {
+        "product_id": "APLUS_UNIFIED_TAO_TAM",
+        "status": "released",
+        "license_id_hash": "6853239571BCF29551440141B4F47BC9E474251C6F99123CB74DB441F91111CC",
+        "updated_at": "2026-12-30T07:08:29.945Z",
+        "source": "manager_license"
+      },
+      "8BB8401D9E1EF57E6A7DDA182F2E683B46ABE5FF7D8AE2BE452110032D74BCC9": {
+        "product_id": "APLUS_UNIFIED_SOLUTION",
+        "status": "released",
+        "license_id_hash": "2388C0AC1B86DB44DE0DD92A24E47FB103B670E4EEDB056446FEADE033E1C233",
+        "updated_at": "2026-12-30T07:08:29.945Z",
+        "source": "manager_license"
+      },
+      "54EB5E48D49988A7A385EE4B9C3D533E2720542A17E12014FB0672D301AE139A": {
+        "product_id": "APLUS_RSCALE",
+        "status": "released",
+        "license_id_hash": "D1D9BFB0315348CA4324D430A4548929A0F30251CEB8162FDF74C9D2A90887B2",
+        "updated_at": "2026-12-30T07:08:29.945Z",
+        "source": "manager_license"
+      },
+      "122216E53FC2441AB183E45F76DA23BE54FB0F1365DF6F66D2492784B62125F5": {
+        "product_id": "APLUS_OPTION",
+        "status": "released",
+        "license_id_hash": "6C9B0DBA4A5430C254B399E987802A969CCB43B4224EE29474D329B6AC401D11",
+        "updated_at": "2026-12-30T07:08:29.945Z",
+        "source": "manager_license"
+      },
+      "AEA0B2044AE4490F42E4EDCA69ED78EB41DEAEE120A488079472776F092C348E": {
+        "product_id": "APLUS_A_FIND",
+        "status": "released",
+        "license_id_hash": "AE135CC4B8FDE5C2C02C8FA9CF111C57A1E39905202EC3D961E6D51267A1AEF3",
+        "updated_at": "2026-12-30T07:08:29.945Z",
+        "source": "manager_license"
+      },
+      "40CB54BDBC91576F06F87536095E7C160DD9A8956CDE2E986F12E487B3569C7F": {
+        "product_id": "APLUS_UNIFIED_CUBE_VIEW",
+        "status": "released",
+        "license_id_hash": "9E576608447FAAB014558DF5F102BB384A9427117DE3BFAA3F850166BF9A5F69",
+        "updated_at": "2026-12-30T07:29:11.793Z",
+        "source": "manager_license"
+      },
+      "FBEA523F7E7C9BF48AE9DE4C6AC22E7F0185B11043D4276AB657E68F3D2C545A": {
+        "product_id": "APLUS_UNIFIED_TROWEL",
+        "status": "released",
+        "license_id_hash": "0E7E8AF38EE90BBEC54771332E85DE2E810F589330B2A207A2EA4A8864D084ED",
+        "updated_at": "2026-12-30T07:29:11.793Z",
+        "source": "manager_license"
+      },
+      "7B390085F2A18E87DF806840F7425CAB2BBF65AFFFD2597A846285F38DD2FC2C": {
+        "product_id": "APLUS_UNIFIED_STRETCH_STANDALONE",
+        "status": "released",
+        "license_id_hash": "BC2CC4D1AFAEF0A57FAF2D9EA67F9DB0C4D5DD8DF889A65398E3C5F1CD9DA980",
+        "updated_at": "2026-12-30T07:29:11.793Z",
+        "source": "manager_license"
+      },
+      "771C468624FCDF51495F1A39B37362DC0897B6A8EA0901F4C024454D90C65FCB": {
+        "product_id": "APLUS_UNIFIED_LIEN_KET_NGANG",
+        "status": "released",
+        "license_id_hash": "E6CC47D8A849C572B4400A99A2C312FC7F46F5D5422F75A9FC53288D49D41492",
+        "updated_at": "2026-12-30T07:29:11.793Z",
+        "source": "manager_license"
+      },
+      "1BF61724B49ADB49A6DC087434E517A98DFAC9A7AFEC2F1DA5FC37D4A3E55379": {
+        "product_id": "APLUS_UNIFIED_LIBRARY",
+        "status": "released",
+        "license_id_hash": "1532EDD323477318A6D419B52D1ADA587A738341D476A409F14F696E956B8E7D",
+        "updated_at": "2026-12-30T07:29:11.793Z",
+        "source": "manager_license"
+      },
+      "969E6781E336EF99D579BE700F80DFF188263D294C500B37836792795AEF8E7F": {
+        "product_id": "APLUS_UNIFIED_DO_DAY_STANDALONE",
+        "status": "released",
+        "license_id_hash": "B748666DCC9F09547A0E2C7060E0604C7423A78353E8D377DD6A14F900CEA415",
+        "updated_at": "2026-12-30T07:29:11.793Z",
+        "source": "manager_license"
+      },
+      "6069B3E3E8D0E3D97B798ED6A0F4EA0D6D710153A26D670105E35427167BAC0A": {
+        "product_id": "APLUS_UNIFIED_DC_PRESET",
+        "status": "released",
+        "license_id_hash": "B080A3AADB5B1D928DCCA9341164B269D8B51EF69D6B8085147F36655DB23D4A",
+        "updated_at": "2026-12-30T07:29:11.793Z",
+        "source": "manager_license"
+      },
+      "A1D772D06078D40ECB14079D0BFB7060BC49381DC8F44F46702E8583DD3A6797": {
+        "product_id": "APLUS_UNIFIED_COMBINE",
+        "status": "released",
+        "license_id_hash": "9B5283F7391F710F52C8F419CA00E21787A40BE03EC0EB85076DE4F61DF44694",
+        "updated_at": "2026-12-30T07:29:11.793Z",
+        "source": "manager_license"
+      },
+      "9E4CEE17676BF8ED5689DDD053C23E1272073687177E95CC138983C028C16912": {
+        "product_id": "APLUS_MCOLOR",
+        "status": "released",
+        "license_id_hash": "60D9276D30413A9A1CA40B545FE8707F065E84A94A0C348FB51DDFB98DAAFE4C",
+        "updated_at": "2026-12-30T07:29:11.793Z",
+        "source": "manager_license"
+      },
+      "BDE6EAD6A0F8695AB173F15AFBB100B2B6BEBF131F51EB6FE255C0D3CBBD47DC": {
+        "product_id": "APLUS_UNIFIED_DUC_KHUNG_STANDALONE",
+        "status": "released",
+        "license_id_hash": "B1E133C2A57ABC4D18043187E85B48D21FD5DFDB1835B9F45A1BAF7734C5FDF8",
+        "updated_at": "2026-12-30T07:29:11.793Z",
+        "source": "manager_license"
+      },
+      "1B97E2B8D0A0A45FDAAE7D1848DA4DEE25050C2332547615C3304DF229A93460": {
+        "product_id": "APLUS_UNIFIED_KHAU_AM_DUONG_STANDALONE",
+        "status": "released",
+        "license_id_hash": "7A4F6B5CCBA41314EF4449BF3445400B14C2E2269ED85DD2A31EE595AF579DDC",
+        "updated_at": "2026-12-30T07:29:11.793Z",
+        "source": "manager_license"
+      },
+      "1CDEFB834980966FDBF71CB1BEAAC433F2416C78076D6D435D30642164F2221E": {
+        "product_id": "APLUS_UNIFIED_KHAU_VAN_STANDALONE",
+        "status": "released",
+        "license_id_hash": "135509D6AFB2526D9496E6C733E294DE6809259DE65882DC8418764BDC2FC84F",
+        "updated_at": "2026-12-30T07:29:11.793Z",
+        "source": "manager_license"
+      },
+      "F5A7D785FBC593799EC0028B1D7D4D06A1B581F12158CF0F35026319B744ADDD": {
+        "product_id": "APLUS_UNIFIED_KHU_DAO_STANDALONE",
+        "status": "released",
+        "license_id_hash": "055BD057C6582A4DC6DF69759512707A3C2CBB2D588019E28DE895908426CFA9",
+        "updated_at": "2026-12-30T07:29:11.793Z",
+        "source": "manager_license"
+      },
+      "B17EDB91E5FDC4F6D937105468AFABCC6018C1A2D6D982BEAF0CF93A8D9185CD": {
+        "product_id": "APLUS_UNIFIED_NGAN_KEO_STANDALONE",
+        "status": "released",
+        "license_id_hash": "EDE6C8CDE5AF262D2DC4BB86E69AC50624CDF2F7124F2B23AA1BC5693D855E83",
+        "updated_at": "2026-12-30T07:29:11.793Z",
+        "source": "manager_license"
+      },
+      "DB9CCA62590FBDE3530CF3878EB4AD93E943E5780F5D211EABB208CB19244127": {
+        "product_id": "APLUS_UNIFIED_NOI_VAN_STANDALONE",
+        "status": "released",
+        "license_id_hash": "1872A9449C50A3B9870E5091E6A6E33474FF8572C7C000475DB375D82E46B207",
+        "updated_at": "2026-12-30T07:29:11.793Z",
+        "source": "manager_license"
+      },
+      "7759FA7350A3C8C3907E307222ABC88954891B046B6CB42E99E7E4A2B5455FE6": {
+        "product_id": "APLUS_UNIFIED_PHUC_HOI_TAM_STANDALONE",
+        "status": "released",
+        "license_id_hash": "41CF3130C81D7F9C9D55B82B24A64CBA7BDD94A55471A14539BB3168FD18089B",
+        "updated_at": "2026-12-30T07:29:11.793Z",
+        "source": "manager_license"
+      },
+      "3E585E3C337682F04D50E2A95CE02148D06C365B85A6B10DDBFE3B4C797A9A9C": {
+        "product_id": "APLUS_UNIFIED_TAO_CANH",
+        "status": "released",
+        "license_id_hash": "374A5C4A75CEA7852FD0828FC2A9228582F456A405A24EFFE55CD1551B51CB1F",
+        "updated_at": "2026-12-30T07:29:11.793Z",
+        "source": "manager_license"
+      },
+      "16683D3B443411E7EF31C99F19A4013C6936F7A1D2695EE9F59008AE35FE5BCD": {
+        "product_id": "APLUS_UNIFIED_UON_CONG_STANDALONE",
+        "status": "released",
+        "license_id_hash": "E96EF07973EEADAAB175B3F2AAC526A11A0E5243440B77CEF7D83C05CA9B99F8",
+        "updated_at": "2026-12-30T07:29:11.793Z",
+        "source": "manager_license"
+      },
+      "92774D58A936938401523D4FE54E6059752814B643BDAC211B0DFD62F74915E6": {
+        "product_id": "APLUS_UNIFIED_BO_GOC_STANDALONE",
+        "status": "released",
+        "license_id_hash": "37D055671FC053A76C0648F0550ECE0CB42D8577C004016419206BDEF6260778",
+        "updated_at": "2026-12-30T07:29:11.793Z",
+        "source": "manager_license"
+      },
+      "FBBD80A46831829D62EF7F0ED8C5BCB05D124B87AEBA98885F105814790F93AD": {
+        "product_id": "APLUS_UNIFIED_BAO_RANH_STANDALONE",
+        "status": "released",
+        "license_id_hash": "7A6C83A88CCF7DB9FF8CBF5F40C101F05A39EE24CE94B1D4020E1DA5D2CD5C51",
+        "updated_at": "2026-12-30T07:29:11.793Z",
+        "source": "manager_license"
+      },
+      "FB1B58A5A20D98D937A13E466B2C53B1B197E82779AE80F751178EA1BFE72475": {
+        "product_id": "APLUS_UNIFIED_TIET_DIEN",
+        "status": "released",
+        "license_id_hash": "E7AC87873A4D6A73D52D05BD86EFD35CCD05F405A9305FDC692E1325034D2E13",
+        "updated_at": "2026-12-30T07:29:11.793Z",
+        "source": "manager_license"
+      },
+      "1B5D4E1276B27A0A9CBC8A842F5C82ECC09EB093ED6D12ECE797930604EE406C": {
+        "product_id": "APLUS_UNIFIED_BAN_LE",
+        "status": "released",
+        "license_id_hash": "2998A0EE590D800ACAACF1F8EE01B598427A0B9B38651A975DDC13E2A87FAADB",
+        "updated_at": "2026-12-30T07:29:11.793Z",
+        "source": "manager_license"
+      },
+      "65071FF1CB9EE2C6720DF2E34B6FFDFA4E5814EA854A9F98B95987991980EE9E": {
+        "product_id": "APLUS_UNIFIED_TAO_TAM",
+        "status": "released",
+        "license_id_hash": "4E16BDDD1F230277F083B701D569B1C8DA19797D3D0EFFB75C1C8111D60C9F40",
+        "updated_at": "2026-12-30T07:29:11.793Z",
+        "source": "manager_license"
+      },
+      "2CCD1A4E9846B2394FDA539F8300BEB3FED1814EE9DCCBC45E59DF3F9FF90152": {
+        "product_id": "APLUS_UNIFIED_SOLUTION",
+        "status": "released",
+        "license_id_hash": "DBDE0F96CDD4FF29754582A49936B419A2833CC10194C4CC3367980F16CCD613",
+        "updated_at": "2026-12-30T07:29:11.793Z",
+        "source": "manager_license"
+      },
+      "A872323D21B75FCA9DC7C3A60CB4CAD3B49937CBFE7F8675BB96321DD33A4E5E": {
+        "product_id": "APLUS_RSCALE",
+        "status": "released",
+        "license_id_hash": "C63522D888B3EF0336CBA4270CE767C3181BC2FD1B2DE231BD2DD3AB9654EA9A",
+        "updated_at": "2026-12-30T07:29:11.793Z",
+        "source": "manager_license"
+      },
+      "573929EC27A1BD663AC39B78430ADD1972ACBD698CA0523B77B303D44F3A26FA": {
+        "product_id": "APLUS_OPTION",
+        "status": "released",
+        "license_id_hash": "C65EA3625E592ACD006DD7293D3E0A8FD9FE58950BF6F7D0401A9E7CC7ED8083",
+        "updated_at": "2026-12-30T07:29:11.793Z",
+        "source": "manager_license"
+      },
+      "AA29C88C08F676CE7F5D11E897228DF4F7379CCB806AF4BB5CF61FD583B6875E": {
+        "product_id": "APLUS_A_FIND",
+        "status": "released",
+        "license_id_hash": "FD03FED4188D70C25608B3BB63A53488F9E10BD7F9B6F59A9647DF221AED5516",
+        "updated_at": "2026-12-30T07:29:11.793Z",
+        "source": "manager_license"
+      },
+      "B11E35841A7D1E79342A2DDCD6F3C69903F2F5E9A5139CA203629A3CBEC6B100": {
+        "product_id": "APLUS_UNIFIED_CUBE_VIEW",
+        "status": "replaced",
+        "license_id_hash": "9A963E0F0A2FE4B23DED86353256551AFADA9DFA69463E36D4AAD29D13701A40",
+        "updated_at": "2026-12-26T07:31:52.753Z",
+        "source": "manager_license"
+      },
+      "ACC49D5819355AAE549D4540682BD25744B4DC995A686658D9115B1623FD69D7": {
+        "product_id": "APLUS_OPTION",
+        "status": "replaced",
+        "license_id_hash": "1A27E7AC5C1D71A29D410B914E8A0E3E2E5AD079ED79DBF58D235D4647A36AD2",
+        "updated_at": "2026-12-26T07:31:52.753Z",
+        "source": "manager_license"
+      },
+      "D4ACE700697E0F66008F664521BA3BAF7DFDE55EFB2DDE2EB1FC4F8A2717A362": {
+        "product_id": "APLUS_UNIFIED_CUBE_VIEW",
+        "status": "released",
+        "license_id_hash": "5938822598E56632F236F881E7A2E664BBC8FDD449FEDA05B5910D724F2C4A5E",
+        "updated_at": "2026-12-30T03:37:16.613Z",
+        "source": "manager_license"
+      },
+      "6CA12FFEAC77054CEE3F58F423F70D0477F72CC734D77908A4AAD36BB0D4F023": {
+        "product_id": "APLUS_UNIFIED_TROWEL",
+        "status": "released",
+        "license_id_hash": "3E7C91BA5371D6A9A5DDBC984293284C8EF7F2018EB72891B76320344CDDB6FF",
+        "updated_at": "2026-12-30T03:37:16.613Z",
+        "source": "manager_license"
+      },
+      "DD724058261740B259F750759FBD67D245BC547D00044844F21DC31D7E94FEEB": {
+        "product_id": "APLUS_UNIFIED_STRETCH_STANDALONE",
+        "status": "released",
+        "license_id_hash": "D8CF4E602DF406F3985CEC999C66A7B61E18AFB3A96F15A6B161AA93886A5249",
+        "updated_at": "2026-12-30T03:37:16.613Z",
+        "source": "manager_license"
+      },
+      "3CFDCAAB2D37EC0BBA8317EB119E5793F9744E49D209708A1E7BA40E6A4BB12F": {
+        "product_id": "APLUS_UNIFIED_LIEN_KET_NGANG",
+        "status": "released",
+        "license_id_hash": "74FBDF7CB0D5E041C5653B31A156C75D32F6EDA03163557532B0D54DA7DEEA7E",
+        "updated_at": "2026-12-30T03:37:16.613Z",
+        "source": "manager_license"
+      },
+      "C8C58B95434A9534F1F7B9FF8C7F27A882CF9DE2B115A679E2CDAE0D50EA6B85": {
+        "product_id": "APLUS_UNIFIED_LIBRARY",
+        "status": "released",
+        "license_id_hash": "3DD0C642C0FBF9BB6FA79DBB04DE3F0A29F45886F505B26357D395AC5F3E994A",
+        "updated_at": "2026-12-30T03:37:16.613Z",
+        "source": "manager_license"
+      },
+      "085A82C2D77BBD6540A065CFB93E6EC67AAB80E429770C00C16087BBC450B044": {
+        "product_id": "APLUS_UNIFIED_DO_DAY_STANDALONE",
+        "status": "released",
+        "license_id_hash": "6FDAB517EA1CA3FE33F214DA221875EC04BD95E5023963B50A2C5E60B5A91315",
+        "updated_at": "2026-12-30T03:37:16.613Z",
+        "source": "manager_license"
+      },
+      "06F86FB454EC5122A289DF191E8C62C4A08BBDB792F563D6D54CDC7899FA3370": {
+        "product_id": "APLUS_UNIFIED_DC_PRESET",
+        "status": "released",
+        "license_id_hash": "073CC26F90D50D2726D9CF9C18101F87C5E46DC2D46601565A3A80515ADD9426",
+        "updated_at": "2026-12-30T03:37:16.613Z",
+        "source": "manager_license"
+      },
+      "1A4C19FC8722F3A5319E8C222AEBA63C39AE3532518723BEAEB828A56320DC2B": {
+        "product_id": "APLUS_UNIFIED_COMBINE",
+        "status": "released",
+        "license_id_hash": "F8D0DFE03085F5FC11DFAF55975944CBBE0E6F14E54EFA3E5D78886C58CC0C28",
+        "updated_at": "2026-12-30T03:37:16.613Z",
+        "source": "manager_license"
+      },
+      "E3FA4FC7A16FCC96BEFCF210E680E10B0E50165B26EF391448B6AEBAE034AFDB": {
+        "product_id": "APLUS_MCOLOR",
+        "status": "released",
+        "license_id_hash": "439E67D16DD28AF3C746030C9B0244F520CE1116E7ACBA293A1812A3C3E55DA2",
+        "updated_at": "2026-12-30T03:37:16.613Z",
+        "source": "manager_license"
+      },
+      "6833CD200897108AD4EC7FD8CAFCB592027BFE7FD90385F742A1D3FE2EFC15C2": {
+        "product_id": "APLUS_UNIFIED_DUC_KHUNG_STANDALONE",
+        "status": "released",
+        "license_id_hash": "1695900D15F33D2B28AC0533ECAC5486DE963DA6E481F11D39A24E9E07AC586F",
+        "updated_at": "2026-12-30T03:37:16.613Z",
+        "source": "manager_license"
+      },
+      "1CC5FD23882872EE1E0EA38AE7D84C8B5121E7122AAE965B49C5EE76D6E40EC4": {
+        "product_id": "APLUS_UNIFIED_KHAU_AM_DUONG_STANDALONE",
+        "status": "released",
+        "license_id_hash": "404F77285465B172A3E07B00C4709B93F669B03387E5F409959F5ED368BA81E7",
+        "updated_at": "2026-12-30T03:37:16.613Z",
+        "source": "manager_license"
+      },
+      "108FDE4B791A619F312BC0D6DD113A4BAFC841976ACF4E38E8367E34CEF0069C": {
+        "product_id": "APLUS_UNIFIED_KHAU_VAN_STANDALONE",
+        "status": "released",
+        "license_id_hash": "035A5ABC09E1027A7C858915D85DDC2A0CE16A1B48CD6C692C7C9F7B74FEF769",
+        "updated_at": "2026-12-30T03:37:16.613Z",
+        "source": "manager_license"
+      },
+      "FBBC41D9F5D1A02134BD628E3907556B2D1803CE6BE07DCF47CF33C31CDCD94D": {
+        "product_id": "APLUS_UNIFIED_KHU_DAO_STANDALONE",
+        "status": "released",
+        "license_id_hash": "4012F4DE975BC853BE6723860D8FB31EC677D94F90D7FB8F0AFE9447A752B1C5",
+        "updated_at": "2026-12-30T03:37:16.613Z",
+        "source": "manager_license"
+      },
+      "5B3A719DD0920E1010813DEFBDFD84F3F527036884416577F5A12FFB4DE8ECD7": {
+        "product_id": "APLUS_UNIFIED_NGAN_KEO_STANDALONE",
+        "status": "released",
+        "license_id_hash": "BA71AF249C8B441104918BF859506C4A3912BC4C3DBDB7DA787E808BAE66AFAA",
+        "updated_at": "2026-12-30T03:37:16.613Z",
+        "source": "manager_license"
+      },
+      "6757C2F931859D1016F6832BF83A7B346DB1B146E3B76B1F3551DCFF6DDA60F7": {
+        "product_id": "APLUS_UNIFIED_NOI_VAN_STANDALONE",
+        "status": "released",
+        "license_id_hash": "98244C87436606504580087314DCEC83BB97B8056A31B9687F4C54E83F8172D1",
+        "updated_at": "2026-12-30T03:37:16.613Z",
+        "source": "manager_license"
+      },
+      "47B6B209F8522048E23203D653DDF0631AED6EBBCEB3E3892107B43E4D3D3E74": {
+        "product_id": "APLUS_UNIFIED_PHUC_HOI_TAM_STANDALONE",
+        "status": "released",
+        "license_id_hash": "9DD131D68E073BD28ED0A8491275C0E5A3F404CB57D28D3E88A6331DF3438177",
+        "updated_at": "2026-12-30T03:37:16.613Z",
+        "source": "manager_license"
+      },
+      "D03B07FB49E5B9CBCF2FCC53C98FADA04C63076A70CED50D06BCF1DDC1F685CE": {
+        "product_id": "APLUS_UNIFIED_TAO_CANH",
+        "status": "released",
+        "license_id_hash": "B5424E59E1E4170EA110280BA11BDD4A28E676619F311D342B2BF9092D6214E5",
+        "updated_at": "2026-12-30T03:37:16.613Z",
+        "source": "manager_license"
+      },
+      "E047EBCA0DB3E11F0FD05802DBBBBEB337E5486C3F10F7618A60CEBA91FF5991": {
+        "product_id": "APLUS_UNIFIED_UON_CONG_STANDALONE",
+        "status": "released",
+        "license_id_hash": "2B951C9FF36445D9D8C746E1F629090E5FFD5F539C7C953349095898CB6D7D7A",
+        "updated_at": "2026-12-30T03:37:16.613Z",
+        "source": "manager_license"
+      },
+      "713DFE494E05651B616A75D45D2DB4E9A54CEEEBF762B0CD7AF575A6C693AF90": {
+        "product_id": "APLUS_UNIFIED_BO_GOC_STANDALONE",
+        "status": "released",
+        "license_id_hash": "E9C2B4EDADF82B784077332F6DBC7E453A6ACC222003FD56BE173AC0BE1DC2FF",
+        "updated_at": "2026-12-30T03:37:16.613Z",
+        "source": "manager_license"
+      },
+      "EB2AFF399AE91A9531ED6D1FD53F862352B455128FD055DED5EA8AF6729C15E6": {
+        "product_id": "APLUS_UNIFIED_BAO_RANH_STANDALONE",
+        "status": "released",
+        "license_id_hash": "90EF28BE8FDDB1279BB03696BED33132D48F43B38AB3F4152CF437FE34C747CD",
+        "updated_at": "2026-12-30T03:37:16.613Z",
+        "source": "manager_license"
+      },
+      "6230CFE59EA93B7EA6CD2D0BDCD362CE8B710D1D679A17D291FA5768C478ACB2": {
+        "product_id": "APLUS_UNIFIED_TIET_DIEN",
+        "status": "released",
+        "license_id_hash": "6D1B1019488227F3D9C3E5A3D5769426FEE57CFEC5C726C53C0E26CECDDAA9FE",
+        "updated_at": "2026-12-30T03:37:16.613Z",
+        "source": "manager_license"
+      },
+      "1E580288EB372F007340EE118E48D6D637150C0AE7DB62F48966F0298271C6C3": {
+        "product_id": "APLUS_UNIFIED_BAN_LE",
+        "status": "released",
+        "license_id_hash": "1380883101394AEE225A8AB3548FA90C9D7A1A36126925A3C7845A1F335315B2",
+        "updated_at": "2026-12-30T03:37:16.613Z",
+        "source": "manager_license"
+      },
+      "10CED426FE9A1483CD83BFD65FE91BC743347CD10B9291D6964E7D390B3D0391": {
+        "product_id": "APLUS_UNIFIED_TAO_TAM",
+        "status": "released",
+        "license_id_hash": "3042EE3E7C020D3FC9AAC7190AE2FFA1C996D53E8C815CE994495832A37F8FC8",
+        "updated_at": "2026-12-30T03:37:16.613Z",
+        "source": "manager_license"
+      },
+      "B407C78891A1A8DECB82F00DC36E022059660E597CBDDB02B826BA1360889225": {
+        "product_id": "APLUS_UNIFIED_SOLUTION",
+        "status": "released",
+        "license_id_hash": "5B54100D612B95ACF46965C80D8CCD3AE15E0B74766B5626885EBA24170A7070",
+        "updated_at": "2026-12-30T03:37:16.613Z",
+        "source": "manager_license"
+      },
+      "971B365852C999C57734B02549303B7CDEB70C46617CB7F57FFDA4F08AAA67F6": {
+        "product_id": "APLUS_RSCALE",
+        "status": "released",
+        "license_id_hash": "4B6E957C9302316C603BF918C3CE3BC63FBE0DE1C3CCA2B12E1FD25952C355AC",
+        "updated_at": "2026-12-30T03:37:16.613Z",
+        "source": "manager_license"
+      },
+      "47238B20BEE156F1E04B922585F373878524F156BE5161E0BDA2DEAC3E6334AC": {
+        "product_id": "APLUS_OPTION",
+        "status": "released",
+        "license_id_hash": "00C9D06F4FC6BAACF0919A766EA703080E60CC87A14E2209E0711772AF1CCEFC",
+        "updated_at": "2026-12-30T03:37:16.613Z",
+        "source": "manager_license"
+      },
+      "4ED9D18938198D46017C03F28396C5E5C6E3DB5B238D84F14791EF7BBDD4EDD4": {
+        "product_id": "APLUS_A_FIND",
+        "status": "released",
+        "license_id_hash": "524D919AA0BDEC84272DC5D58C3AE1597DBA9D6BDD60BAE8478082374C938646",
+        "updated_at": "2026-12-30T03:37:16.613Z",
+        "source": "manager_license"
+      },
+      "0C52B8A720F71B5FA74A1464DADF8586442823F4325A27391A1C702059AE879B": {
+        "product_id": "APLUS_OPTION",
+        "status": "replaced",
         "license_id_hash": "A3695563D937A2F70BDEA1E0FB0A043FDFC16540B060B3B59C1FD20476AE2778",
-        "updated_at": "2026-12-25T04:43:36.806Z",
+        "updated_at": "2026-12-26T07:11:12.657Z",
         "source": "manager_license"
       },
       "6FC284FC538B891D142EF919BCB77AC4332D2AC212F0815F3DBB36BFCECA6F77": {
         "product_id": "APLUS_UNIFIED_CUBE_VIEW",
-        "status": "issued",
+        "status": "replaced",
         "license_id_hash": "6B3420DB838CF695A93061345C7B19407F6F4E9255D1718B25F652AB70D1F1B4",
-        "updated_at": "2026-12-25T04:43:45.803Z",
+        "updated_at": "2026-12-26T07:11:12.657Z",
         "source": "manager_license"
       },
       "9F8F3F566AE50F52E232D901B7327EDE09771FB455D3096399E9045AA2EDD583": {
@@ -125,9 +2043,9 @@
       },
       "21FD392C9FD6285FB04631A4479625BF520636447C150C35C4AB5D864E1B76E3": {
         "product_id": "APLUS_UNIFIED_SOLUTION",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "462F0B67885DE6A49C326B7609729D48F5F2843D88841FC46A2CA4864F8BC123",
-        "updated_at": "2026-12-06T14:36:12.800Z",
+        "updated_at": "2026-12-31T14:23:00.963Z",
         "source": "manager_license"
       },
       "89DA161166D2A36E5EF28C870E6C311CBA69AF5BC6B1CF6F4F83EAF1D6744933": {
@@ -146,170 +2064,170 @@
       },
       "83AF456AA7330CE78C5A5E5017CC70C024CA1EAD07920AF794A7C2BCB939C489": {
         "product_id": "APLUS_UNIFIED_TROWEL",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "3239ED33A25C3052F82B8BA678AD58C13DA7B1923B04A7DF2EC52EB2ED1E9B35",
-        "updated_at": "2026-12-02T01:47:47.858Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "749693F70AE0C321E3F7230C765135F531BCCB0C572743EE61DF7BC6D7E30082": {
         "product_id": "APLUS_UNIFIED_STRETCH_STANDALONE",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "2F31F97B653D5FFD5513DDFB4F7B2110CD717034FDF07183043F1A920D3B9B51",
-        "updated_at": "2026-12-02T01:47:47.858Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "BC0C28FE5BE97B6B55E0EB94CA72310F3A5F65823C1BBA7F56D06BECE5FC8773": {
         "product_id": "APLUS_UNIFIED_LIEN_KET_NGANG",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "2F7B94DB503A716A5AD9195D11D67641C52EB5E0B0D600C1D54D542D3A8691F3",
-        "updated_at": "2026-12-02T01:47:47.858Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "7259FD8FDB26AE05EF3814A3427A3C204E5145D295F9330D3899497A371DEE50": {
         "product_id": "APLUS_UNIFIED_LIBRARY",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "5741ACEE48222F3D003E8D6297BFAC263018074240568CAB792773D53D2FD50B",
-        "updated_at": "2026-12-02T01:47:47.858Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "DA6B40F0126F6C01E734699448389AAD166C1CB2E1B8AE9F4EB1F40E7E6363DF": {
         "product_id": "APLUS_UNIFIED_DO_DAY_STANDALONE",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "E7579CE6D0C93E9FDC5B3B65F5AA96AABC3653452A0FF86FE825A18CDA5E419B",
-        "updated_at": "2026-12-02T01:47:47.858Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "231792BF50743D773F01BCDD4E951E5CCA4C51E865687CBCB966082852B9BFE8": {
         "product_id": "APLUS_UNIFIED_DC_PRESET",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "ED4C81D9423F95D86123E9D7AD14CEAA2CDD26F136F165B1D1D66AF6172BB14B",
-        "updated_at": "2026-12-02T01:47:47.858Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "7A0BACFCAAC98AFBDCBC95DD3BB36D9D60496C36CBBEABD8F9F7C7590DB4535B": {
         "product_id": "APLUS_UNIFIED_COMBINE",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "02F710F8FB94AACAF33B1D851E925C5C3E27D4A3100CDA851E3F39BC892BD6F6",
-        "updated_at": "2026-12-02T01:47:47.858Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "287BC979F23650B3A60B0EAC3A951DF44CB50BEF7FAD6BD5E637EAD0564D881A": {
         "product_id": "APLUS_MCOLOR",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "23B583F714B8137B7FF386273103DC06600C55999C39BB93B9B2CF366B75D424",
-        "updated_at": "2026-12-02T01:47:47.858Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "A75694F7948866B41E1657543C7BB37BA5F061484294F48D198877B61A708CF4": {
         "product_id": "APLUS_UNIFIED_DUC_KHUNG_STANDALONE",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "AADB8954B9F6C5A51B44CABD4CD2D2FD8E47503C778840913D256C2EF3163A9F",
-        "updated_at": "2026-12-02T01:47:47.858Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "F9E70B0346369F085F791E4603CACF181A61129CC891A67C6B3857159B5DE96C": {
         "product_id": "APLUS_UNIFIED_KHAU_AM_DUONG_STANDALONE",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "0AB5AC98F78EBAD780C0D00EA4F97C8E50D7BEC58842CD512D0319A1C2F8667F",
-        "updated_at": "2026-12-02T01:47:47.858Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "44143DC9E45FE47AE387E63F3A44628D5ADB9DDA1A4CCA2F94C0AD759EDB435F": {
         "product_id": "APLUS_UNIFIED_KHAU_VAN_STANDALONE",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "1C711E28CEEA65F1A1159E8CE91CD0B2D22F9DC84D3F81C749DDE637B4B00A9D",
-        "updated_at": "2026-12-02T01:47:47.858Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "B3F20E5CA5BA02CFC89A91C5996EC8BD63283935B6D8105C5D2335F4F25BDBF1": {
         "product_id": "APLUS_UNIFIED_KHU_DAO_STANDALONE",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "A149864D07B54CBAD7CD4712C82F94A2A712458E6ED795A692B16D5C5726B661",
-        "updated_at": "2026-12-02T01:47:47.858Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "DCC32C98990AACCFDA3816EDCBC6258F1F77077E9DB93FE02C4B04A32895B480": {
         "product_id": "APLUS_UNIFIED_NGAN_KEO_STANDALONE",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "59178C003EDF803E1DE51528DE1CE0118189F360B2C40636B664A3BF928ABDA5",
-        "updated_at": "2026-12-02T01:47:47.858Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "4BBB67DF6772B9247A150433914D5474D27C03F2654337B6258627E680D7718A": {
         "product_id": "APLUS_UNIFIED_NOI_VAN_STANDALONE",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "D6FA18143457207FE563B0031E579EEA64802FFD9A6F954FDDD6532AAFD5070B",
-        "updated_at": "2026-12-02T01:47:47.858Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "1D072234C94D6DBFE3F244A2DF8AE4C9E543940BC653C5BABE5DE50FF332B31C": {
         "product_id": "APLUS_UNIFIED_PHUC_HOI_TAM_STANDALONE",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "1746C6DEA215B9658F580A12D30EF283821B1ABC956D938D43397F7CB324572A",
-        "updated_at": "2026-12-02T01:47:47.858Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "343946D06C88D283EA0AEC0730E0D0B8D2B33D7AA1B78B5ADCEE6477E1BB89BF": {
         "product_id": "APLUS_UNIFIED_TAO_CANH",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "F6292E32B218F141510B767593DD0536A914F1BA10FD8D2075A88FDEB7DC7B95",
-        "updated_at": "2026-12-02T01:47:47.858Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "3066F7EB602B039D2B8DB1E783B27459122959EE874D08FCE909E90996957568": {
         "product_id": "APLUS_UNIFIED_UON_CONG_STANDALONE",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "9DC6A772C4C3B8A98DD66755B24653D0971030D58F1D5385AF7469A97F2D0213",
-        "updated_at": "2026-12-02T01:47:47.858Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "EBA6238BBDB94D9912DA5123963F920E19287B6B7A3BCE8CBA69887E8AD46C99": {
         "product_id": "APLUS_UNIFIED_BO_GOC_STANDALONE",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "7C278178F128021A3EF93D0532B5759D8E7B8BEC4C00783573445DC0B7633A9A",
-        "updated_at": "2026-12-02T01:47:47.858Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "65041C01C87150C6067DE8B40F459EC422303CD3D629375CCC0D1EC527223791": {
         "product_id": "APLUS_UNIFIED_BAO_RANH_STANDALONE",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "D2650828520D22EA251F77863A236D622EA57EF6DBF4A7BF4B0D34AA837385F6",
-        "updated_at": "2026-12-02T01:47:47.858Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "C92C1728A0DF21FBB53DCC2625D4F842C4B23C6EA64E1BF206136D0EC8A0A269": {
         "product_id": "APLUS_UNIFIED_TIET_DIEN",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "E468D1D535C7FA4CA91A1B8A92025EB69C4C82FCDC8442F3070EBE95C359C271",
-        "updated_at": "2026-12-02T01:47:47.858Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "A393972F93624A18BCEAC5A44BF838BD672869B7653BF92B7D4805B880481A30": {
         "product_id": "APLUS_UNIFIED_BAN_LE",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "5FE1F96BCC03CC1F1B4D985A6DDBF52DB44EE633A4A582E636E784214F426770",
-        "updated_at": "2026-12-02T01:47:47.858Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "D9108BECBF76BE26C20A4874A8FA5C81874A5BA20B10705514B59E22D8255098": {
         "product_id": "APLUS_UNIFIED_TAO_TAM",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "9A37123DF357C9BCF4EC529F18FCFC641EE3C29A1403F1EBB81A99C72D6E8DCD",
-        "updated_at": "2026-12-02T01:47:47.858Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "652F036623185D4ADBA443D2E33BCDE79F776CF05C2CB10690D484B922A66106": {
         "product_id": "APLUS_UNIFIED_SOLUTION",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "5DB627541DA859C1ABE3149A63AC5D9426A8FDA7D8B3B1D8D4ED0BAE2D824F32",
-        "updated_at": "2026-12-02T01:47:47.858Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "033F9BFDEFD236168A920EA6A75BED6414FEB7D77E2CDEE0FAFC4F2BEE140F1B": {
         "product_id": "APLUS_RSCALE",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "9CC0D437BA0AD1457B71DE032A3DB0B4FC9AE868C6DCCCE33A5DF8D56E34DE5D",
-        "updated_at": "2026-12-02T01:47:47.858Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "5391BD045D0830181BA9FC2DB7732DA926374962A295882452B0E6B05ACA7442": {
@@ -321,9 +2239,9 @@
       },
       "8EFA2E0E1AAF07E909E20F25144C3F7858AEA1CE46AD436C6C6018C46BBB5F53": {
         "product_id": "APLUS_A_FIND",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "890CE18F54D0092F83857BCC132AC8C17D539EEE688FC478A0339199035509C7",
-        "updated_at": "2026-12-02T01:47:47.858Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "8D4D43D9B8C1E651006C34BDF5DD909B90164961CBF08968637BA4DD9A7AA866": {
@@ -335,170 +2253,170 @@
       },
       "E260D6506CA163B37CC6D70EEB6B7ACB093D24946A9EE31CC1654F6F443045CE": {
         "product_id": "APLUS_UNIFIED_TROWEL",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "28C5E243413F70E09205B6F212C33FA4B0C841873A30A39F5F0A1AECFEE03E9B",
-        "updated_at": "2026-11-20T01:59:08.690Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "56C4C89C158D98AD5D1C612F048E7B6DB65DF0B10562AF8C8B4B6A6484FEF509": {
         "product_id": "APLUS_UNIFIED_STRETCH_STANDALONE",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "FA06F7563887D39434B4232AF915F019E6F47B8025E3C82BA86EBF0675DF7467",
-        "updated_at": "2026-11-20T01:59:08.690Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "3E5E892D5F5BBDA2A5F2EA6B7364739C1EB9938D1D59A124507AC06C142F1ADE": {
         "product_id": "APLUS_UNIFIED_LIEN_KET_NGANG",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "C20E701DE048269B47FF6CD7602D98C1F4361CE4964DF51C3CF0D9DBD764F99D",
-        "updated_at": "2026-11-20T01:59:08.690Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "CB8DCE9F2466C205D979F2899BDB377B8CCE2A7512EE30F8F689A4C1F6AD24D3": {
         "product_id": "APLUS_UNIFIED_LIBRARY",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "6C3ECCB1D1B5A73B2B6B3A9AF007301CF8FDF67715B18941E2A3A75EF761FAED",
-        "updated_at": "2026-11-20T01:59:08.690Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "A3F700B1406AD184BC3F6CEEFB43AA349303AAFE3282BC0B000E9B22BDB144A0": {
         "product_id": "APLUS_UNIFIED_DO_DAY_STANDALONE",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "143427A4D717E9104213EEBD7DB31A1FC068E79A75B1BCF190BC6A4720E324C0",
-        "updated_at": "2026-11-20T01:59:08.690Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "0816A9C57D3E13BEA53FCE83C445AE534DF2F92D54D7218E3D900AD5A3A95FEF": {
         "product_id": "APLUS_UNIFIED_DC_PRESET",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "683CEB194F602D219FAB0B31BA855A98A1AD071030D80AE883BA5B58049A1D4C",
-        "updated_at": "2026-11-20T01:59:08.690Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "3115F50C0EEB13A4E562555E9068DE52A3D1374DC8CD550693E435A1CC53215D": {
         "product_id": "APLUS_UNIFIED_COMBINE",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "10DF46EBE009DD397B2119B39811B574FB501A7D0D14B11239524023E086E321",
-        "updated_at": "2026-11-20T01:59:08.690Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "102EA66828AEAE3ACA1E6CC9DDE2A3632C67DB993A3B591AEFAF07A6E5957BF7": {
         "product_id": "APLUS_MCOLOR",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "D766CE52835E0E75BBFEE4C09F5A7C4FA61A7D31596A2A3BFC7D9A3F530072F9",
-        "updated_at": "2026-11-20T01:59:08.690Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "D5B0971687B9404F4D3DB5F944901BF6D4E1AF675438B87CF482434FCAEA9D6D": {
         "product_id": "APLUS_UNIFIED_DUC_KHUNG_STANDALONE",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "E1065D725A664882FF5188DE8060E1D310626EEE573BA2AB48DA756FF1C582C5",
-        "updated_at": "2026-11-20T01:59:08.690Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "FD70AE06E52E7D786E7F07E5916B5CD2E1EEA84C3D8B90D9780E7B774822083D": {
         "product_id": "APLUS_UNIFIED_KHAU_AM_DUONG_STANDALONE",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "C92B10DED6D7871AB673D56E15050B54EA60C117CC7FE45BAB71218270279E05",
-        "updated_at": "2026-11-20T01:59:08.690Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "9D0AE929B274F996BA97E719F4FA501BD4247C6541AFB3B2797A6D48C6DC8BB1": {
         "product_id": "APLUS_UNIFIED_KHAU_VAN_STANDALONE",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "42B85396B4F7B48C56FEBE89E409D377BCC8E7FCE383B6A6E4651F091F72D845",
-        "updated_at": "2026-11-20T01:59:08.690Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "F233D186970331516818F9283F32B823C6E14A2FA2FA6515D852ABBF9C87F665": {
         "product_id": "APLUS_UNIFIED_KHU_DAO_STANDALONE",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "E66807C7271B88F97C6F08E8B8FB6508D899CE706CB311C807257AA399DBB36E",
-        "updated_at": "2026-11-20T01:59:08.690Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "DA1D104704FCBEC27E9A909F2E416F64725E940A436E36714F8D28FDAA5CBD3F": {
         "product_id": "APLUS_UNIFIED_NGAN_KEO_STANDALONE",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "23C151099ACA3098B3F7F1EFE5C06FAA7F5B22726FAE76BCC57D32A65A2B2128",
-        "updated_at": "2026-11-20T01:59:08.690Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "9B5195E4C7F445CFCB0907F9BCF42F86D0E509D42C3DC16FFF04F75E2B867200": {
         "product_id": "APLUS_UNIFIED_NOI_VAN_STANDALONE",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "F27DE615FE6495AEF5F797D66952F1EB1F2C31D9FD01FDDCB2E4A1B16FF685F3",
-        "updated_at": "2026-11-20T01:59:08.690Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "DBD07C1EDB5B3A9CA7B41D901146197C77E8DC18FF081B92A4B3A0B4EDB32E4A": {
         "product_id": "APLUS_UNIFIED_PHUC_HOI_TAM_STANDALONE",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "341CA170AD9AF2BFB2FDC89E7CCD662F6314B6E73B8604E4916A4AF71E3FB480",
-        "updated_at": "2026-11-20T01:59:08.690Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "000FAD1161845410F9A0DF1ADB13AAE62941B7AE9E818072D925713EA427BBE7": {
         "product_id": "APLUS_UNIFIED_TAO_CANH",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "CECDE20559A803CE6BC1FA3637F9070C5E5BE9E200CAC1BEAF4F3F7B24939254",
-        "updated_at": "2026-11-20T01:59:08.690Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "2433E2E36A8D014650E8C8C541681F35D7EC0074BA6BC53D316069C5BD64ACE8": {
         "product_id": "APLUS_UNIFIED_UON_CONG_STANDALONE",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "1A16C58401DAEAA30F8516D4574C9696CD50BF3CA6ED83CB4544DFDFD40D7D09",
-        "updated_at": "2026-11-20T01:59:08.690Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "98B21AE509713486149FBB4DA2B0130C22E0C4BDF4D680E9828B5AA131C5C541": {
         "product_id": "APLUS_UNIFIED_BO_GOC_STANDALONE",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "08AB76AE9725E1DCABA75572CADC16DB96DFA30520CDF986933461D589089E82",
-        "updated_at": "2026-11-20T01:59:08.690Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "558771B733C1FBF1F0C2451BF5703EF22E89C7509ED30DDFE0CAA81D56356720": {
         "product_id": "APLUS_UNIFIED_BAO_RANH_STANDALONE",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "7D7BAF73A79864BA957741AB8A15A867196BF6E2F5EC1A142884F791A492FF44",
-        "updated_at": "2026-11-20T01:59:08.690Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "DCB67E7D863AD081FE3A1329BDCE0BA2354D359A5620660CD61F5448434BEA54": {
         "product_id": "APLUS_UNIFIED_TIET_DIEN",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "EBCECD4E9505E4B7F4E528580F6D8099CD43EDE2EF607EAC5EFCD9163C63267E",
-        "updated_at": "2026-11-20T01:59:08.690Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "8BEB2D06962DC9D33BCE08B0D1C5BC92A443D5EE6A1F283A041813C86B5EF7A7": {
         "product_id": "APLUS_UNIFIED_BAN_LE",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "BAB925E7BE915423600D55375E8ECEA7720C54CC1CA562311025E049734A3089",
-        "updated_at": "2026-11-20T01:59:08.690Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "91AD504425806E9E90736B745BD24579B7693F6A16C58F4478FCCA8A8FFA920C": {
         "product_id": "APLUS_UNIFIED_TAO_TAM",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "F7F37A5CE4DB1B95709EA10E717816EC3E765AF9B3F8986BD1886729E02A9734",
-        "updated_at": "2026-11-20T01:59:08.690Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "4CF70EB0FFD1F2F9D941E22EDC7AFD7E06DEAD35D30F521D47E792F6653ED2FD": {
         "product_id": "APLUS_UNIFIED_SOLUTION",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "DF5DB6060B55760F927D2236BEADB0FB6120562F2EADAA61A2C909CE6323037C",
-        "updated_at": "2026-11-20T01:59:08.690Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "B6ECA612DD43DD67B233C3C42E7B825895F4755DEA758EE9A24B48BBF6F538D2": {
         "product_id": "APLUS_RSCALE",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "BA507FEC823CC9445F4EA4DE3358041CF685693847316310ADB8137C506E22B4",
-        "updated_at": "2026-11-20T01:59:08.690Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "773EDD37697CE79F7B56485C5E7C4638EA513249D8169FA5524AF9AF1B7B4891": {
@@ -510,9 +2428,9 @@
       },
       "3120986B28859248E060468A07D56707C67A693A1313EE5B28452DF99428DF4A": {
         "product_id": "APLUS_A_FIND",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "74E969B65BD65FA2359A5E1071EA48CB41E3A95EC312DC7C4C0FFC8DB3FBE20E",
-        "updated_at": "2026-11-20T01:59:08.690Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "2D06027CCBD87AD6FE4F7D4245F2549385A29C45588D5BB27080BBF19852FD0D": {
@@ -545,170 +2463,170 @@
       },
       "3BFA76E25738E5960BCD0BDB44EF48E59FCB07FFDB7E3763A9CB621445FB844C": {
         "product_id": "APLUS_UNIFIED_TROWEL",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "4A77C32B7619CE89FE125E337C8977A2DA688660B64EA2B7534428FE8C63A323",
-        "updated_at": "2026-11-19T08:44:49.569Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "3672B873B6BC9CA38F3022E997B1F26C00D816088BBC5DF3A0197D9CB52D41D1": {
         "product_id": "APLUS_UNIFIED_STRETCH_STANDALONE",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "CA0E970F3005D0D66ABC55D4C9425F7ED18B3DE276FD2E78F3AE4158EAB9C2C6",
-        "updated_at": "2026-11-19T08:44:49.569Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "A68EAD5B7FE57C0C6E558C15B7CC52D1725A2D8E45F95AAE68E8A68510706DBA": {
         "product_id": "APLUS_UNIFIED_LIEN_KET_NGANG",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "C4E0395CFCE39E4EDDB9D7AC10C9D71F569F99992446DC43A6C321F8BE736536",
-        "updated_at": "2026-11-19T08:44:49.569Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "A564DD66BF93BCFA8298DECEC36486BE08BE28C3AD6C1464371A7BED52A4DEB3": {
         "product_id": "APLUS_UNIFIED_LIBRARY",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "CDF9F97F155ACB8324C1852B1C61AD77FC95F54BBEC93E0204D1F9CFCF4F48E4",
-        "updated_at": "2026-11-19T08:44:49.569Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "FA2C5BF40D89A12DD94E024D24C352B1B92F9D55A01056559953A4D1CCD9AF4E": {
         "product_id": "APLUS_UNIFIED_DO_DAY_STANDALONE",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "C7CDC08DCDD7AAAC18A31F90011BBA0CFBD23E463E764BB2DCFF7F1CCB19327D",
-        "updated_at": "2026-11-19T08:44:49.569Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "DEC5AA9FC9E5C4DA1CEB99FF06F0C154998322223E69617165239C07C2FB68EF": {
         "product_id": "APLUS_UNIFIED_DC_PRESET",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "D76E61B096ECB9122828B1A70878B89B6F609B5F815CE3D25055B72A8B97B02B",
-        "updated_at": "2026-11-19T08:44:49.569Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "DEB8A4DB29D7E524646825BFC599FAB7E2666BD68599F18E4F3267967742FC9F": {
         "product_id": "APLUS_UNIFIED_COMBINE",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "50789A3E4748E37D356940FB93DE99FD24DF98247481601E620BC0FA2B6A36EC",
-        "updated_at": "2026-11-19T08:44:49.569Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "598FB6208FA0CC0FC7C676F679547386D28976AC3F431CE58A83D0F52314E541": {
         "product_id": "APLUS_MCOLOR",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "C3B17ADF99B24E8F79D5B804640DF2C7ABE22C9F4BECF99BD45C53BB539E2258",
-        "updated_at": "2026-11-19T08:44:49.569Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "C3D15979CDCA76421D68DB9ADF69C9D841973867AAC2167B5FB7688597A2559C": {
         "product_id": "APLUS_UNIFIED_DUC_KHUNG_STANDALONE",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "FEA16E96C3F1E896660805EEF29B1A1CF0342CDA4E2F0B0F97C813EC2D2202D2",
-        "updated_at": "2026-11-19T08:44:49.569Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "B914AD98EBE399713B9A344DF73D74FD0E0C31A7A333DD82A491B3D6F51BAF35": {
         "product_id": "APLUS_UNIFIED_KHAU_AM_DUONG_STANDALONE",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "CBFF1B3A551E3EB473F330B60A6295488556C7E69E8956E86D3DB8117E6A489D",
-        "updated_at": "2026-11-19T08:44:49.569Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "E119FCDCD7AE8625F4707BCECB421FF8FD5E6EACFE8E7F63C7511194E251C489": {
         "product_id": "APLUS_UNIFIED_KHAU_VAN_STANDALONE",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "323728AD127C83C8EE06F1D99A459AA2D5487BA5C8C9EDF62795F672B72D2190",
-        "updated_at": "2026-11-19T08:44:49.569Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "F9FF8D0024D02107C833A3612CE0272EFE4F03603215A804CB06FBF279028F86": {
         "product_id": "APLUS_UNIFIED_KHU_DAO_STANDALONE",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "AC8DB5F19415CB816CF833588A877EDEC2FDBFDAAF9F9E94F54A12E68C206D37",
-        "updated_at": "2026-11-19T08:44:49.569Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "DC9F1D6B5B1D6CB613EE8F8321864C00C0451B7F40790D5EA71036DCE274E78A": {
         "product_id": "APLUS_UNIFIED_NGAN_KEO_STANDALONE",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "5868D88E08F46B39E3A324DCCC1B42E5471967F4549A85F9E017958C865A4B6C",
-        "updated_at": "2026-11-19T08:44:49.569Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "0B9EB6C889E946B5B93FE80048FB7BF6563B2C5B6BF72218C8CA1DB03F8F3E80": {
         "product_id": "APLUS_UNIFIED_NOI_VAN_STANDALONE",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "C98DC0CFD6C637D1EBAB8A05EF957406EC3692B417B2DA44F9219281D1D69307",
-        "updated_at": "2026-11-19T08:44:49.569Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "D7AEDDB0A47E160EF6EE87ACB51B0D434E67ADA244EB86AFC814C2B7E425BD61": {
         "product_id": "APLUS_UNIFIED_PHUC_HOI_TAM_STANDALONE",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "786DA85860D3DBBFA08911D592C2F119C97FAC2F76C3F9939D191D895E0E8612",
-        "updated_at": "2026-11-19T08:44:49.569Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "C827BC482F4D062372000419E4749BB47F12E24A434EA683440E76519FD71300": {
         "product_id": "APLUS_UNIFIED_TAO_CANH",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "F12172FEDB6F4A9CA9C3B51868EFBD4A6A3C84FF5B52DE05E10D84481622B492",
-        "updated_at": "2026-11-19T08:44:49.569Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "B4F70C93BE47F743E9DBC8179CF6E71E44BF442F9FCE377546ACF37256360D3A": {
         "product_id": "APLUS_UNIFIED_UON_CONG_STANDALONE",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "1407510F94060C2F8D07DF6D05DBE375C07A78CF73B879D12577D685A60B736E",
-        "updated_at": "2026-11-19T08:44:49.569Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "0827FB14088F00F8933F94C020530362DD8EFE62E0D60987259302FF6009364F": {
         "product_id": "APLUS_UNIFIED_BO_GOC_STANDALONE",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "ADEB1969C8A48E257A78C5182D286C04406BC74C067CB3D1FE1157F5D4D9417B",
-        "updated_at": "2026-11-19T08:44:49.569Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "5F84C037FA192B7EFEEFF8A58436B8A4F47ED9ABB91B196D81C2BA50385565DC": {
         "product_id": "APLUS_UNIFIED_BAO_RANH_STANDALONE",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "F9CBEDAAF2EB37BFF487CBDA656BB91A5917ED0526A73EB97010FFFED7B16A79",
-        "updated_at": "2026-11-19T08:44:49.569Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "283C68CA5CA405284B74D9472486306A0AFA213D966BD99FFD78F60BE5B4A7B6": {
         "product_id": "APLUS_UNIFIED_TIET_DIEN",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "497A92263B9F6A9C384F031131DF3759948D0D1F7CE97E1D5CBF7D0D2C468628",
-        "updated_at": "2026-11-19T08:44:49.569Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "E8DAE62154B6DE4E35B878FE35FF69C749D2F08FEA41547BDBDA428F92AC0DC8": {
         "product_id": "APLUS_UNIFIED_BAN_LE",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "A0FBF28B15F84C5BA08A15F5A0F02377DC732796C1EEA25E66CDAEA870C283B1",
-        "updated_at": "2026-11-19T08:44:49.569Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "C899E03264948E1E4D51ADC4A4111132D57E64F195C8C2E9CF83647338664E13": {
         "product_id": "APLUS_UNIFIED_TAO_TAM",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "26791FDE88407DDBD81FD98A8F684C3B32CBD2389112A57DDC6F82FF1535A9EA",
-        "updated_at": "2026-11-19T08:44:49.569Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "E661FD8E0C16F119CE88D8E30936BF34384567AD2AED2AB48EA74CDC8D19819B": {
         "product_id": "APLUS_UNIFIED_SOLUTION",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "20A5BE98AB4FA63224B66DBC94802DBBC7F4BC9E935846189A5C6B82BFF61760",
-        "updated_at": "2026-11-19T08:44:49.569Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "4718D98D04F9F6F2CFD0DBE9EAA47A511335E47F5E99E59016DCAC092D22A82D": {
         "product_id": "APLUS_RSCALE",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "C4EF46F823C63547397E8E2F3F434330F72AB3EFA29550E3217367417826DD3A",
-        "updated_at": "2026-11-19T08:44:49.569Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "AE367538B16FEA8EC0BCBCE130DB2478DCA4819661F4E0B1F0643AC539B2F8E0": {
@@ -720,9 +2638,9 @@
       },
       "1FA1F716D79367BF9881F9FD0A4280E66D0260F38867069895DCB8A01305DAC2": {
         "product_id": "APLUS_A_FIND",
-        "status": "issued",
+        "status": "released",
         "license_id_hash": "A844FB988D19192D0160E5740BF8D918BE7256E31466C410DD6D3B6D7162EAD6",
-        "updated_at": "2026-11-19T08:44:49.569Z",
+        "updated_at": "2026-12-30T03:37:16.613Z",
         "source": "manager_license"
       },
       "624F8DAAE46FA4FE34E8CA370802DF185EE6043FEAF85E774692D15508508F91": {
@@ -2339,7 +4257,7 @@
         "product_id": "APLUS_UNIFIED_SOLUTION",
         "status": "replaced",
         "license_id_hash": "0E1B0F2985E62730C37EEDCB1012CEE6E13B30A681A964BE7F376D4D9A0F1EB4",
-        "updated_at": "2026-12-26T03:54:36Z",
+        "updated_at": "2027-01-02T13:25:19Z",
         "source": "manager_license"
       },
       "E41C283C6EC1B4782B7979E469DE88B19EDEAA8F43BEED4EBECBC1ACB9C99938": {
@@ -3326,7 +5244,7 @@
         "product_id": "APLUS_RSCALE",
         "status": "replaced",
         "license_id_hash": "11E6EC8F42E700B6A839A73EE453E9E45552434C4CBFC78FAE842EC42A5258FE",
-        "updated_at": "2026-12-26T03:54:36Z",
+        "updated_at": "2027-01-02T13:25:19Z",
         "source": "manager_license"
       },
       "5272ABE0FAE7A5F8426F2A4D98BEF3CEAF459B4F0DEF597F978C8495C37E04C4": {
@@ -3410,7 +5328,7 @@
         "product_id": "APLUS_OPTION",
         "status": "replaced",
         "license_id_hash": "8971016E9BA2B9EE8ABF359E7313A30511A894598DB6DF93CD553E9394F5209E",
-        "updated_at": "2026-12-26T03:54:36Z",
+        "updated_at": "2027-01-02T13:25:19Z",
         "source": "manager_license"
       },
       "9076C4C1061615D370FDEDA2BE45F4C4C088BE4D52CE27FF53ECAB442B806644": {
@@ -3536,7 +5454,7 @@
         "product_id": "APLUS_OPTION",
         "status": "replaced",
         "license_id_hash": "32807F3AB219DFEDC2E6CC129CD2DD577A3281F481857FD6995B3DE25C2A836D",
-        "updated_at": "2026-12-26T03:54:36Z",
+        "updated_at": "2027-01-02T13:25:19Z",
         "source": "manager_license"
       },
       "3C20165480E6A1608993E2E39E1617007FADA0215725947A64549C0EE0C7D009": {
@@ -4346,7 +6264,7 @@
       }
     }
   },
-  "payload_sha256": "419772ee4fcf5fffca4f1ff66d65f3bce417ca30f012f7333eb6d7d00d12a92e",
-  "signature": "koDZ7X28po+JNXXEgAaBZQESEofo+sBXPyc/Hzwr6GwPrrUsjSSFe5HakhEFVMXivtWZyiJ4b8/5a+tzKRzfF1Sy0LwrhPKBskRXpx4HUv2bL0fl/bhSoyDAiZTLBOeb11gO0kYp3M3zAdosuEKJX7RV9gceLh6ROeCUSGixwugKQ34PSulnMcyUbbiSRtR96VyKLGIH+W8YDx3DJ5mbTSrVdWTVgLpYzoKL55AhluQSfj/J/33q0k+A9cJQozI5JQnVKfxSE/lnFXe2d8+qxHPyzWfnbBWUkFuxFt46wlIpciipB5VWLHDvXwbdXf6H3owBfLJr3J1EQJqSTeOTTXWHxwvR5xcAaGujBiz68blozCtO3uVKpFlxbL+mUwBdod7gF1kMDtqP4TPCodiDaFwtYj0n8PtUcooTloa3eEbmtjszq1cFBJuejVwT2zGVV1EAdLBKZ2Tq5fxTm1zMZbPYeohAPW3fTdNubmMaxXNO225v/RCONVVR0/x7wUjE",
+  "payload_sha256": "5bce9ea61bdbc928700c34d608cff526f7261b2c366f3388165843fdc287865a",
+  "signature": "lWjE8YCwLB8ZjFOiIUgXi/39FoR9CaPj+1Ut02u48wd6Su93xG+64HHgvlt8R/9iwcgoGcutzcrixNzqG65PLAFXLLYX/r3se3ajjJcJqTypUGxWUwNrVbQN3WqFhqzA9dddqsxiTalKCyqLs7Ssn8imJ8Xwxy5LBQeIknz8RIWQacHHBsiiJHic6dcwKp+gFXJ/puxdvqyixAb+8OyrmgSZ6V8DGXXD7QdCOi2zJTbY0+tV56wS85Qacdw6O7SxOYZi4d8QIbraY8x2F6i3VPNPURr/mzZYIcSUKUtikC+EaGtkDCE/eTr8pPb4+yqoHmwgLOnkEQrCMSaRLo13+DErFWLqa45T9KalUIGUsffKat+sT9Efks7Qeg9oDQ4r+pjJp1/6MKPH/z0I5vgwV46iyWSszAldp+b1jaaok0f4cx8ElceAqiqvqwACgsUZFR0vunrJsxdzoydF4/9epIm/+9oQKnuZnHFe1mgNqN0pFGcry2QBPvHgU5mnVjWM",
   "public_key_fingerprint": "ABCC-9154-A6F5-DD74-EF77-7BCD-B10B-A128-966D-60C2-BAED-D8F3-9AFD-F816-9288-2400"
 }
