@@ -6,7 +6,7 @@
   "payload": {
     "schema": 2,
     "provider": "github_signed_snapshot",
-    "generated_at": "2027-01-02T13:26:16Z",
+    "generated_at": "2027-01-02T14:05:26Z",
     "entry_count": 893,
     "active_record_count": 787,
     "tombstone_count": 118,
@@ -4257,7 +4257,7 @@
         "product_id": "APLUS_UNIFIED_SOLUTION",
         "status": "replaced",
         "license_id_hash": "0E1B0F2985E62730C37EEDCB1012CEE6E13B30A681A964BE7F376D4D9A0F1EB4",
-        "updated_at": "2027-01-02T13:25:19Z",
+        "updated_at": "2027-01-02T14:02:42Z",
         "source": "manager_license"
       },
       "E41C283C6EC1B4782B7979E469DE88B19EDEAA8F43BEED4EBECBC1ACB9C99938": {
@@ -5244,7 +5244,7 @@
         "product_id": "APLUS_RSCALE",
         "status": "replaced",
         "license_id_hash": "11E6EC8F42E700B6A839A73EE453E9E45552434C4CBFC78FAE842EC42A5258FE",
-        "updated_at": "2027-01-02T13:25:19Z",
+        "updated_at": "2027-01-02T14:02:42Z",
         "source": "manager_license"
       },
       "5272ABE0FAE7A5F8426F2A4D98BEF3CEAF459B4F0DEF597F978C8495C37E04C4": {
@@ -5328,7 +5328,7 @@
         "product_id": "APLUS_OPTION",
         "status": "replaced",
         "license_id_hash": "8971016E9BA2B9EE8ABF359E7313A30511A894598DB6DF93CD553E9394F5209E",
-        "updated_at": "2027-01-02T13:25:19Z",
+        "updated_at": "2027-01-02T14:02:42Z",
         "source": "manager_license"
       },
       "9076C4C1061615D370FDEDA2BE45F4C4C088BE4D52CE27FF53ECAB442B806644": {
@@ -5454,7 +5454,7 @@
         "product_id": "APLUS_OPTION",
         "status": "replaced",
         "license_id_hash": "32807F3AB219DFEDC2E6CC129CD2DD577A3281F481857FD6995B3DE25C2A836D",
-        "updated_at": "2027-01-02T13:25:19Z",
+        "updated_at": "2027-01-02T14:02:42Z",
         "source": "manager_license"
       },
       "3C20165480E6A1608993E2E39E1617007FADA0215725947A64549C0EE0C7D009": {
@@ -6264,7 +6264,7 @@
       }
     }
   },
-  "payload_sha256": "f31a805517bd1c656868c3957d9d5ae60677493a3abe082023a62ea980220992",
-  "signature": "GShM1xVBvgOYF5DQNVC7JIsRn6dBvH/J2sPXPvD7HcQObW7y5nkjfGrqAM3l99qDWJ6a1dZeR13rNz+Fc7E0wNwJEy6LR72Mbzij9EVs1MUHfgcp2CLufcOc2NWzvr38F9cMCASJ7r8Z2wCRNKuJLBNeYqLPczj7SLQep4ElTU/jj8+/icSSi/NBlPoiJtjqE3EStF+apSxRPQkzRnUngAG8IExHtlb/5GBGXq38ZPO0Xp2ONphAT8S3oqaET447acqaFu2DqMni1gtyDquzdSCtNkq065gkjklVzSVcJaWwhZ4qGShWCh6rAVHIe13r6o+T0D3NSAHuHvJanoqaigZyDwOJNGOMX6O5STjF/RthL28jHqFI98Oesi6/Rg0M2uWx6cd4Oln8ILU3hPagd3WwrMjxkdvr5wHrDMs2m/r9SRzyCI7tAFzU08HjYCF2tVvQAeqzr6E3JX07l6f47j99V8gYvw3Z7EQVESc4YZw+4CZbE3nL945dafAOizb4",
+  "payload_sha256": "dce7c5d1f813cd275b16cf1c8f297f8c70230d38d52d7770a1d9f2ac8f54e6dd",
+  "signature": "kBPU5/yufn6QFpf/RoH3NNSSg+EtInSu2fRjLA6pUJuVOSSWaxweYdQO20SIeomUov0LQ5uciBvO36ehaWRBPw0RZZJbIrA7jO9UzX4GYvnhSQsUEvL82PuEQ+sSOtVNJ1WlR3ay9lFfPuyI2xw2k9VQgNHkh1bF3+6S5vPEW1Kvj16sM0WGo0SRLiI8FT7RVh4uEGEFdz97uSqXrKuM8W0Zj5iECsNHZ8r9syLGNKGtoxL0BGvBEQ3TKsfFHloqTzWCMKDcSMP6p4dnItyWLi9Jj/CYDbQxBifX/MGygWjnO7qKfu+nl7QEVTizUB42LNPzigoUOWL2wH0EudElxyrxprHzL1vZcMsphPnfa+oCi5HBZQ7j9K7WgKc9Ld9N33KNrMEUyO6bjKOiTU7jwNttPLJQtMJwzfJeN0U6p6YHa0VV4v3o+NKIinJxXmlftWl4sVvp5UVr6ZomNfaK7RZvGdGkArKwXBIlQ//+jLcMK8vC1mTs35NTNqobIs+S",
   "public_key_fingerprint": "ABCC-9154-A6F5-DD74-EF77-7BCD-B10B-A128-966D-60C2-BAED-D8F3-9AFD-F816-9288-2400"
 }
