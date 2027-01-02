@@ -6,7 +6,7 @@
   "payload": {
     "schema": 2,
     "provider": "github_signed_snapshot",
-    "generated_at": "2027-01-02T13:25:36Z",
+    "generated_at": "2027-01-02T13:26:16Z",
     "entry_count": 893,
     "active_record_count": 787,
     "tombstone_count": 118,
@@ -6264,7 +6264,7 @@
       }
     }
   },
-  "payload_sha256": "5bce9ea61bdbc928700c34d608cff526f7261b2c366f3388165843fdc287865a",
-  "signature": "lWjE8YCwLB8ZjFOiIUgXi/39FoR9CaPj+1Ut02u48wd6Su93xG+64HHgvlt8R/9iwcgoGcutzcrixNzqG65PLAFXLLYX/r3se3ajjJcJqTypUGxWUwNrVbQN3WqFhqzA9dddqsxiTalKCyqLs7Ssn8imJ8Xwxy5LBQeIknz8RIWQacHHBsiiJHic6dcwKp+gFXJ/puxdvqyixAb+8OyrmgSZ6V8DGXXD7QdCOi2zJTbY0+tV56wS85Qacdw6O7SxOYZi4d8QIbraY8x2F6i3VPNPURr/mzZYIcSUKUtikC+EaGtkDCE/eTr8pPb4+yqoHmwgLOnkEQrCMSaRLo13+DErFWLqa45T9KalUIGUsffKat+sT9Efks7Qeg9oDQ4r+pjJp1/6MKPH/z0I5vgwV46iyWSszAldp+b1jaaok0f4cx8ElceAqiqvqwACgsUZFR0vunrJsxdzoydF4/9epIm/+9oQKnuZnHFe1mgNqN0pFGcry2QBPvHgU5mnVjWM",
+  "payload_sha256": "f31a805517bd1c656868c3957d9d5ae60677493a3abe082023a62ea980220992",
+  "signature": "GShM1xVBvgOYF5DQNVC7JIsRn6dBvH/J2sPXPvD7HcQObW7y5nkjfGrqAM3l99qDWJ6a1dZeR13rNz+Fc7E0wNwJEy6LR72Mbzij9EVs1MUHfgcp2CLufcOc2NWzvr38F9cMCASJ7r8Z2wCRNKuJLBNeYqLPczj7SLQep4ElTU/jj8+/icSSi/NBlPoiJtjqE3EStF+apSxRPQkzRnUngAG8IExHtlb/5GBGXq38ZPO0Xp2ONphAT8S3oqaET447acqaFu2DqMni1gtyDquzdSCtNkq065gkjklVzSVcJaWwhZ4qGShWCh6rAVHIe13r6o+T0D3NSAHuHvJanoqaigZyDwOJNGOMX6O5STjF/RthL28jHqFI98Oesi6/Rg0M2uWx6cd4Oln8ILU3hPagd3WwrMjxkdvr5wHrDMs2m/r9SRzyCI7tAFzU08HjYCF2tVvQAeqzr6E3JX07l6f47j99V8gYvw3Z7EQVESc4YZw+4CZbE3nL945dafAOizb4",
   "public_key_fingerprint": "ABCC-9154-A6F5-DD74-EF77-7BCD-B10B-A128-966D-60C2-BAED-D8F3-9AFD-F816-9288-2400"
 }
